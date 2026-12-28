@@ -91,3 +91,4 @@
 - 推之前先開一個網頁伺服器看一次，例如 `python3 -m http.server`，再開 `http://localhost:8000`
 - `.vercelignore` 讓 `測試/` 和 README 不會出現在網站上
 - 玩家的進度存在瀏覽器裡（`neko-raid-1`），跟著網址走。換網址，進度不會跟過去
+- 跑規則測試：測試檔找的是 `/home/user/cat`，先做一個連結指到這個資料夾，再跑 `node 測試/rules.mjs`（還有 `rules2`、`rules3`、`rules4`），不用裝別的東西
