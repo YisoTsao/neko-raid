@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>貓咪搜打撤 試玩版</title>
-<meta name="claude:search" content="3D 俯視角射擊小遊戲《貓咪搜打撤》的試玩版：橘貓阿橘背著魚背包，闖進老鼠幫佔領的魚市場，開槍、飛撲、翻箱子搜東西，再跳進綁氣球的紙箱撤離。老鼠、寶物和撤離點每趟都換位置，還有停電、大霧、下雨等狀況。飛撲時時間會變慢。賺的錢可以升級貓窩，第二張地圖是起司工廠。第三張地圖是老鼠大飯店，要躡手躡腳別吵醒大家。還有通緝要犯、自己挑的加辣規則和十二隻走失的小貓。另一種玩法「鬧到天亮」：老鼠一波一波來，每過一波從三個怪招挑一個，二十五種怪招可以疊，每晚都不一樣。三隻貓打法不同：灰叔落地會震暈老鼠，小黑會留下紙板替身。羊毛氈手作風格，搞笑可愛，類似搜打撤（extraction shooter）遊戲。電腦和手機都能玩。">
+<meta name="claude:search" content="3D 俯視角射擊小遊戲《貓咪搜打撤》的試玩版：橘貓阿橘背著魚背包，闖進老鼠幫佔領的魚市場，開槍、飛撲、翻箱子搜東西，再跳進綁氣球的紙箱撤離。老鼠、寶物和撤離點每趟都換位置，還有停電、大霧、下雨等狀況。飛撲時時間會變慢。賺的錢可以升級貓窩，第二張地圖是起司工廠。第三張地圖是老鼠大飯店，要躡手躡腳別吵醒大家。還有通緝要犯、自己挑的加辣規則和十二隻走失的小貓。另一種玩法「鬧到天亮」：老鼠一波一波來，每過一波從三個怪招挑一個，二十五種怪招可以疊，每晚都不一樣。三隻貓打法不同：灰叔落地會震暈老鼠，小黑會留下紙板替身。救回來的小貓可以帶出門，十二隻各有絕活，一起出門會長大。羊毛氈手作風格，搞笑可愛，類似搜打撤（extraction shooter）遊戲。電腦和手機都能玩。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -30,20 +30,21 @@
 </div>
 <div id="start"><div class="t"><h1>貓咪<br>搜打撤</h1><p class="sub">老鼠幫佔了魚市場。衝進去，搜東西，跳進紙箱撤離。</p><div id="cats" role="radiogroup" aria-label="選一隻貓"></div><p id="catd"></p><button id="go" disabled>載入中</button><p id="keys"></p></div></div>
 <div id="pause" class="pan" hidden><div class="in"><h2>先休息一下</h2><p id="how"></p><div id="pl" hidden></div><button id="res2">繼續</button><button id="quit" class="g">回標題</button></div></div>
-<div id="end" class="pan" hidden><div class="in"><h2 id="eh"></h2><p id="ep"></p><div id="loot"></div><p id="ejob"></p><p id="ewant"></p><p id="ekit"></p><div id="stats"></div>
+<div id="end" class="pan" hidden><div class="in"><h2 id="eh"></h2><p id="ep"></p><div id="loot"></div><p id="ejob"></p><p id="ewant"></p><p id="ekit"></p><div id="epal"></div><div id="stats"></div>
   <div class="bt"><button id="again2" hidden>再鬧一晚</button><button id="again">回貓窩</button></div></div></div>
 <div id="pick" class="pan" hidden><div class="in"><h2 id="pkh"></h2><p id="pkp"></p><div id="cards"></div><div class="bt"><div id="own"></div><button id="leave" class="g"></button></div></div></div>
 <div id="prep" class="pan" hidden><div class="in"><div class="ph"><h2 class="sr">阿橘的貓窩</h2><div id="tabs" role="tablist"><button role="tab" id="t1" aria-selected="true" aria-controls="p1">出發</button><button role="tab" id="t2" aria-selected="false" aria-controls="p2">升級</button><button role="tab" id="t3" aria-selected="false" aria-controls="p3">挑戰</button><button role="tab" id="t4" aria-selected="false" aria-controls="p4">小貓</button></div><b id="cash2">$0</b></div>
   <div id="p1" role="tabpanel" aria-labelledby="t1">
   <div id="modes" role="radiogroup" aria-label="怎麼玩"></div>
   <div id="who" role="radiogroup" aria-label="誰去"></div>
+  <button id="palb" hidden></button>
   <div id="np" hidden></div><div id="raid">
   <div id="maps" role="radiogroup" aria-label="要去哪裡"></div>
   <div id="day"></div><div id="plan" hidden></div>
   <h3 id="jh">委託，選一個</h3><div id="jobs" role="radiogroup" aria-label="委託"></div>
   <h3 id="sh">帶什麼去</h3><div id="shop"></div><p id="snote"></p></div></div>
   <div id="p3" role="tabpanel" aria-labelledby="t3" hidden><p id="lock"></p><div id="hardin"><h3>通緝要犯<small>抓到再撤離，送帽子</small></h3><div id="wants" role="radiogroup" aria-label="通緝要犯"></div><h3><span>加辣<small>挑幾條都可以</small></span><b id="hot"></b></h3><div id="chili"></div><h3>帽子</h3><div id="hats" role="radiogroup" aria-label="帽子"></div></div></div>
-  <div id="p4" role="tabpanel" aria-labelledby="t4" hidden><h3><span>走失的小貓</span><b id="kn"></b></h3><p class="kp">老鼠幫把牠們關在籠子裡。找到牠，背著牠活著撤離，牠就會住進貓窩。</p><ul id="team"></ul><div id="kits"></div></div>
+  <div id="p4" role="tabpanel" aria-labelledby="t4" hidden><h3><span>走失的小貓</span><b id="kn"></b></h3><p class="kp" id="kp"></p><div id="mine"></div><ul id="team"></ul><div id="kits"></div></div>
   <div class="bt" id="gobar"><button id="go2">出發</button><span id="sum"></span><button id="home" class="g">回標題</button></div>
   <div id="p2" role="tabpanel" aria-labelledby="t2" hidden><div id="ups"></div></div></div></div>
 <div id="fail" class="pan" hidden><div class="in"><h2>有東西沒載入</h2><button onclick="location.reload()">重新載入</button></div></div>
@@ -51,6 +52,7 @@
 <script src="three.min.js"></script>
 <script src="config.js"></script>
 <script src="night.js"></script>
+<script src="pals.js"></script>
 <script src="map.js"></script>
 <script src="sim.js"></script>
 <script src="kit.js"></script>

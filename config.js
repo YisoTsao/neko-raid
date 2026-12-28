@@ -11,7 +11,7 @@ window.CFG = {
   cats: {
     0: { t: '落地像大石頭', good: '多 3 條命，落地會震暈老鼠、壓爛木箱', bad: '跑得慢，只能飛撲 1 次，很大聲', life: 3, run: .89, jump: .84, charge: -1, regen: 1.15, slow: .45, slam: { r: 2.7, dmg: 40, stun: 1.35, din: 15, noise: 12 } },
     1: { t: '什麼都會', good: '飛撲時間變慢，踩老鼠會踩暈', bad: '沒有特別弱的地方' },
-    2: { t: '來無影去無蹤', good: '飛撲留下紙板替身騙老鼠，偷襲更痛，槍聲小', bad: '少 3 條命，踩得比較輕', life: -3, run: 1.08, jump: 1.2, din: .5, noise: .6, stomp: .75, stun: .4, veil: { T: 2, hp: 5, amb: .45, x: 1.9 } } },
+    2: { t: '來無影去無蹤', good: '飛撲留下紙板替身騙老鼠，偷襲更痛，槍聲小', bad: '少 3 條命，踩得比較輕', life: -3, run: 1.08, jump: 1.2, din: .5, noise: .6, stomp: .75, stun: .4, veil: { T: 2, hp: 5, amb: .45, x: 1.9, save: 1.6, sub: 9 } } },
 
   player: { speed: 5.3, fireSpeed: 4.1, lives: 9, iframe: .45, bag: 8, healT: .9, heal: 4 },
   // 飛撲：半空中打不到貓，而且時間變慢
