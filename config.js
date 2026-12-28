@@ -42,6 +42,7 @@ window.CFG = {
     cart:   { name: '鐵頭', vip: true, hp: 700, speed: 3.2, r: .72, aim: .85, rest: .7, dash: 11.5, dashT: 2 },
     king:   { name: '鼠王', vip: true, big: true, hp: 2200, speed: 2.4, r: .85, aim: .8, rest: 1.9, turn: 3, bspeed: 10.5, spread: 0 },
     fake:   { name: '分身', fake: true, hp: 1, speed: 2.6, r: .6, burst: 3, gap: .16, aim: .8, rest: 1.8, bspeed: 13, spread: .08 },
+    gold:   { name: '金老鼠', hp: 170, speed: 4.75, r: .42 },
     boss:   { name: '鼠老大', big: true, hp: 640, speed: 1.9, r: .85, burst: 34, gap: .075, aim: .95, rest: 2.5, bspeed: 14, spread: .1, turn: 1.15 },
   },
   shooters: 3,            // 最多幾隻老鼠同時開槍
