@@ -1,0 +1,3 @@
+import { open } from './lib.mjs'; const { g, errs, close } = await open({ w: 800, h: 450, root: '/home/user/cat' });
+await g.evaluate(() => { GAME.seed = 21; GAME.manual = true; GAME.bot = S => ({ mx: 0, mz: 0, ax: S.p.x, az: S.p.z - 3 }); GAME.begin(); window.st = (n) => { for (let i = 0; i < n; i++) GAME.step(1 / 60); GAME.step(1 / 60, true); }; window.at = (x, z) => { GAME.S.p.x = x; GAME.S.p.z = z; GAME.S.foes.length = 0; st(80); }; });
+const P = [[12.8, 5.4], [7.2, 5.4], [17, 7.2], [3.6, 5.4], [45, 3], [30.6, 12.6], [43, 10.4], [24, 9]]; for (let i = 0; i < P.length; i++) { await g.evaluate(p => at(...p), P[i]); await g.screenshot({ path: `o/d${i}.png` }); } console.log(errs.slice(0, 3)); await close();

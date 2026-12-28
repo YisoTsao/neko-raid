@@ -1,0 +1,3 @@
+import { open } from './lib.mjs'; const { g, errs, close } = await open({ w: 800, h: 450, root: '/home/user/cat' });
+await g.evaluate(() => { GAME.seed = 21; GAME.manual = true; GAME.bot = S => ({ mx: 0, mz: 0, ax: S.p.x, az: S.p.z - 3 }); GAME.begin(); GAME.S.p.x = 12.8; GAME.S.p.z = 5.4; GAME.S.foes.length = 0; for (let i = 0; i < 100; i++) GAME.step(1 / 60); GAME.S.ev.push({ t: 'found', tier: 3, o: { k: 'item', id: 'lucky' }, x: 12.8, z: 4.2 }); GAME.S.pick.push({ k: 'item', id: 'lucky', x: 12.8, z: 4.2, y: 1.5, vx: 0, vz: 1.6, vy: 4.2, t: 0 }); });
+for (let i = 0; i < 8; i++) { await g.evaluate(() => { for (let i = 0; i < 4; i++) GAME.step(1 / 60); GAME.step(1 / 60, true); }); await g.screenshot({ path: `o/e${i}.png` }); } await close();
