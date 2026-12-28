@@ -86,7 +86,7 @@
 英文、CrazyGames 投稿規格。小貓全部救回之後沒有新的目標。
 
 ## 放上網和更新（這個 repo 才有的說明）
-- 這個 repo 接在 Vercel 的 `neko-raid` 專案。推到正式分支，網站就會自動更新，不用建置
+- 這個 repo 接在 Vercel 的 `neko-raid` 專案。主要分支是 `main`，新版都推到這裡，不用建置。Vercel 的正式分支設成 `main`，推上去網站就會自動更新
 - 更新成新版本：把新版的 `index.html`、所有 `.js`、`style.css` 和 `測試/` 蓋過來，`第N版備份/` 不要放；README 換新時把這一段留著
 - 推之前先開一個網頁伺服器看一次，例如 `python3 -m http.server`，再開 `http://localhost:8000`
 - `.vercelignore` 讓 `測試/` 和 README 不會出現在網站上
