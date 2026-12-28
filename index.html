@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>貓咪搜打撤 試玩版</title>
-<meta name="claude:search" content="3D 俯視角射擊小遊戲《貓咪搜打撤》的試玩版：橘貓阿橘背著魚背包，闖進老鼠幫佔領的魚市場，開槍、飛撲、翻箱子搜東西，再跳進綁氣球的紙箱撤離。老鼠、寶物和撤離點每趟都換位置，還有停電、大霧、下雨等狀況。飛撲時時間會變慢。賺的錢可以升級貓窩，第二張地圖是起司工廠。第三張地圖是老鼠大飯店，要躡手躡腳別吵醒大家。還有通緝要犯、自己挑的加辣規則和十二隻走失的小貓。另一種玩法「鬧到天亮」：老鼠一波一波來，每過一波從三個怪招挑一個，二十五種怪招可以疊，每晚都不一樣。羊毛氈手作風格，搞笑可愛，類似搜打撤（extraction shooter）遊戲。電腦和手機都能玩。">
+<meta name="claude:search" content="3D 俯視角射擊小遊戲《貓咪搜打撤》的試玩版：橘貓阿橘背著魚背包，闖進老鼠幫佔領的魚市場，開槍、飛撲、翻箱子搜東西，再跳進綁氣球的紙箱撤離。老鼠、寶物和撤離點每趟都換位置，還有停電、大霧、下雨等狀況。飛撲時時間會變慢。賺的錢可以升級貓窩，第二張地圖是起司工廠。第三張地圖是老鼠大飯店，要躡手躡腳別吵醒大家。還有通緝要犯、自己挑的加辣規則和十二隻走失的小貓。另一種玩法「鬧到天亮」：老鼠一波一波來，每過一波從三個怪招挑一個，二十五種怪招可以疊，每晚都不一樣。三隻貓打法不同：灰叔落地會震暈老鼠，小黑會留下紙板替身。羊毛氈手作風格，搞笑可愛，類似搜打撤（extraction shooter）遊戲。電腦和手機都能玩。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -28,7 +28,7 @@
   <button id="bd"><svg viewBox="0 0 48 48"><path d="M24 27c6 0 11 5 11 9.500S30 42 24 42s-11-1-11-5.500S18 27 24 27z"/><ellipse cx="10.500" cy="22" rx="4.500" ry="6"/><ellipse cx="19" cy="13.500" rx="4.700" ry="6.500"/><ellipse cx="29" cy="13.500" rx="4.700" ry="6.500"/><ellipse cx="37.500" cy="22" rx="4.500" ry="6"/></svg><span>飛撲</span><em id="bdn">2</em></button>
   <button id="br">換彈</button><button id="bq">換槍</button><button id="bh">吃罐頭</button>
 </div>
-<div id="start"><div class="t"><h1>貓咪<br>搜打撤</h1><p class="sub">老鼠幫佔了魚市場。衝進去，搜東西，跳進紙箱撤離。</p><div id="cats" role="radiogroup" aria-label="選一隻貓"></div><button id="go" disabled>載入中</button><p id="keys"></p></div></div>
+<div id="start"><div class="t"><h1>貓咪<br>搜打撤</h1><p class="sub">老鼠幫佔了魚市場。衝進去，搜東西，跳進紙箱撤離。</p><div id="cats" role="radiogroup" aria-label="選一隻貓"></div><p id="catd"></p><button id="go" disabled>載入中</button><p id="keys"></p></div></div>
 <div id="pause" class="pan" hidden><div class="in"><h2>先休息一下</h2><p id="how"></p><div id="pl" hidden></div><button id="res2">繼續</button><button id="quit" class="g">回標題</button></div></div>
 <div id="end" class="pan" hidden><div class="in"><h2 id="eh"></h2><p id="ep"></p><div id="loot"></div><p id="ejob"></p><p id="ewant"></p><p id="ekit"></p><div id="stats"></div>
   <div class="bt"><button id="again2" hidden>再鬧一晚</button><button id="again">回貓窩</button></div></div></div>
@@ -36,6 +36,7 @@
 <div id="prep" class="pan" hidden><div class="in"><div class="ph"><h2 class="sr">阿橘的貓窩</h2><div id="tabs" role="tablist"><button role="tab" id="t1" aria-selected="true" aria-controls="p1">出發</button><button role="tab" id="t2" aria-selected="false" aria-controls="p2">升級</button><button role="tab" id="t3" aria-selected="false" aria-controls="p3">挑戰</button><button role="tab" id="t4" aria-selected="false" aria-controls="p4">小貓</button></div><b id="cash2">$0</b></div>
   <div id="p1" role="tabpanel" aria-labelledby="t1">
   <div id="modes" role="radiogroup" aria-label="怎麼玩"></div>
+  <div id="who" role="radiogroup" aria-label="誰去"></div>
   <div id="np" hidden></div><div id="raid">
   <div id="maps" role="radiogroup" aria-label="要去哪裡"></div>
   <div id="day"></div><div id="plan" hidden></div>

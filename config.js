@@ -6,6 +6,13 @@ window.CFG = {
   HERO: 1,
   heroNames: ['灰叔', '阿橘', '小黑', '三花', '藍灰貓'], heroPick: [1, 2, 0],
 
+  // ===== 每隻貓的打法。阿橘是標準，其他兩隻只寫跟牠不一樣的地方 =====
+  // life 多幾條命、run 跑多快、jump 飛撲多快、charge 多幾次飛撲、regen 恢復要幾倍時間、slow 飛撲時世界多慢、din 開槍多吵、stomp 踩人多痛、stun 踩暈多久
+  cats: {
+    0: { t: '落地像大石頭', good: '多 3 條命，落地會震暈老鼠、壓爛木箱', bad: '跑得慢，只能飛撲 1 次，很大聲', life: 3, run: .89, jump: .84, charge: -1, regen: 1.15, slow: .45, slam: { r: 2.7, dmg: 40, stun: 1.35, din: 15, noise: 12 } },
+    1: { t: '什麼都會', good: '飛撲時間變慢，踩老鼠會踩暈', bad: '沒有特別弱的地方' },
+    2: { t: '來無影去無蹤', good: '飛撲留下紙板替身騙老鼠，偷襲更痛，槍聲小', bad: '少 3 條命，踩得比較輕', life: -3, run: 1.08, jump: 1.2, din: .5, noise: .6, stomp: .75, stun: .4, veil: { T: 2, hp: 5, amb: .45, x: 1.9 } } },
+
   player: { speed: 5.3, fireSpeed: 4.1, lives: 9, iframe: .45, bag: 8, healT: .9, heal: 4 },
   // 飛撲：半空中打不到貓，而且時間變慢
   pounce: { charges: 2, regen: 2.1, T: .46, speed: 10.6, worldSlow: .26, selfSlow: .74, airDmg: 1.5, stomp: 48, stun: 1.35, hitR: 1.05 },

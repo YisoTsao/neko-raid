@@ -69,6 +69,8 @@ M.hero = id => {
   return g;
 };
 
+// 紙板做的貓：小黑飛撲時留在原地騙老鼠
+M.standee = id => { const [c, b] = ACT.COL[id], g = G(), h = ACT.head(id); g.add(mesh(part(2).add(rb(.74, .62, .035, .012), 0xc99459, 0, 1.02, -.05).add(rb(.56, .74, .035, .012), 0xc99459, 0, .44, -.05).add(box(.5, .06, .4), 0xb8803f, 0, .03, -.08).add(box(.05, .7, .05), 0xb8803f, 0, .4, -.1, -.12).add(ell(.2, .27, .03, 16), c, 0, .42, 0).add(ell(.12, .17, .03, 12), b, 0, .38, .018).add(ell(.07, .05, .03, 8), c, .14, .14, .01).add(ell(.07, .05, .03, 8), c, -.14, .14, .01).add(rb(.3, .07, .03, .01), 0xe23e2c, 0, .66, .02).geo())); h.scale.set(1.3, 1.3, .16); h.position.set(0, .98, .01); g.add(h); return g; };
 // ===== 小貓：坐著的一小團，十二種毛色 =====
 const KG = {}; M.kitten = id => { if (!KG[id]) { const C = window.CFG.kits[id].c, n = Object.keys(window.CFG.kits).indexOf(id), [c, b, d] = C, st = n % 4; const p = part(0).add(sculpt((x, y, z) => { const t = (1 - y) / 2; return [x * (.07 + t * .055), y * .115, z * (.065 + t * .06)]; }, 14), c, 0, .115, 0).add(ell(.065, .075, .04, 10), b, 0, .1, .085); for (const e of [-1, 1]) p.add(ell(.032, .025, .05, 8), id === 'sock' ? 0xffffff : b, e * .055, .022, .1); p.add(tube([[0, .04, -.1], [.09, .03, -.14], [.16, .05, -.07], [.15, .09, -.01]], .026, .02, 7, 10), c).add(sph(.022, 8), d, .15, .095, -.005);
     p.add(sculpt((x, y, z) => [x * .15, y * .125 - (z > 0 ? 0 : 0), z * .125], 18), c, 0, .315, .015).add(ell(.07, .045, .045, 10), b, 0, .275, .115); for (const e of [-1, 1]) p.add(cone(.05, .1, 4), n === 2 && e > 0 ? d : c, e * .092, .43, 0, 0, .78, e * -.28).add(cone(.028, .06, 4), 0xffb0b8, e * .092, .425, .022, 0, .78, e * -.28);

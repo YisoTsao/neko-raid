@@ -107,3 +107,11 @@ body.touch #pw i{width:27px;height:27px;border-radius:8px}body.touch #pw img{wid
 #end .bt{margin-top:12px}
 body:not(.touch) #pw.s i{width:30px;height:30px}body:not(.touch) #pw.s img{width:27px;height:27px}
 #intro.nt{top:13%;font-size:clamp(28px,4vw,44px);animation-duration:2.1s}@media(orientation:portrait){#intro.nt{top:19%}}
+
+/* ===== 三隻貓的打法 ===== */
+#catd{margin:0 0 14px;font-size:16px;line-height:1.45;background:rgba(22,63,82,.72);border-radius:14px;padding:8px 14px;width:max-content;max-width:min(400px,100%);text-shadow:none}#catd b{display:block;font-weight:400;font-size:19px;color:var(--gold)}#catd span{display:block}
+#who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:10px}#who button{display:flex;align-items:center;gap:6px;text-align:left;background:#f0dcb4;border:3px solid transparent;border-radius:14px;padding:2px 8px 2px 4px;font-size:18px;line-height:1.2;min-height:52px}#who button[aria-checked=true]{background:var(--gold);border-color:var(--ink)}#who img{width:44px;height:44px;flex:none}#who button b{display:block;font-weight:400;font-size:12.500px;color:#8a5a00}#who button[aria-checked=true] b{color:var(--ink)}#who p{grid-column:1/-1;margin:0;font-size:15px;line-height:1.4;color:#5b3f4c}#who p b{font-weight:400;color:#a4301f;margin-right:8px}#who p b::after{content:"。"}
+@media(orientation:portrait){#catd{margin:0 auto 12px;font-size:14.500px;text-align:left;padding:6px 12px}#who p{font-size:14px}#who button{font-size:16px;padding:2px 4px}#who img{width:38px;height:38px}}
+@media(max-height:460px){#catd{margin-bottom:8px;font-size:13px;padding:4px 10px;line-height:1.35}#catd b{font-size:15px}#who{margin-bottom:6px}#who button{font-size:15px;min-height:42px}#who img{width:32px;height:32px}#who p{font-size:12.500px;line-height:1.3}#who button b{font-size:11.500px}}
+@media(orientation:landscape) and (min-height:461px) and (max-height:820px){h1{font-size:clamp(54px,6.200vw,76px)}h1 br{display:none}h1{white-space:nowrap}.sub{font-size:18px;margin-bottom:12px;max-width:none}#keys{margin-top:12px;line-height:1.7}.t{max-width:520px}}
+@media(max-height:460px){.t{max-width:470px}}
