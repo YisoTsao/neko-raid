@@ -4,9 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>貓咪搜打撤 試玩版</title>
-<meta name="claude:search" content="3D 俯視角射擊小遊戲《貓咪搜打撤》的試玩版：橘貓阿橘背著魚背包，闖進老鼠幫佔領的魚市場，開槍、飛撲、翻箱子搜東西，再跳進綁氣球的紙箱撤離。老鼠、寶物和撤離點每趟都換位置，還有停電、大霧、下雨等狀況。飛撲時時間會變慢。貓窩可以走來走去，有倉庫和買賣，賺的錢可以升級貓窩，第二張地圖是起司工廠。第三張地圖是老鼠大飯店，要躡手躡腳別吵醒大家。還有通緝要犯、自己挑的加辣規則和十二隻走失的小貓。另一種玩法「鬧到天亮」：老鼠一波一波來，每過一波從三個怪招挑一個，二十五種怪招可以疊，每晚都不一樣。三隻貓打法不同：灰叔落地會震暈老鼠，小黑會留下紙板替身。救回來的小貓可以帶出門，十二隻各有絕活，一起出門會長大。羊毛氈手作風格，搞笑可愛，類似搜打撤（extraction shooter）遊戲。電腦和手機都能玩。">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<meta name="claude:search" content="3D 俯視角射擊小遊戲《貓咪搜打撤》的試玩版：橘貓阿橘背著魚背包，闖進老鼠幫佔領的魚市場，開槍、飛撲、翻箱子搜東西，再跳進綁氣球的紙箱撤離。老鼠、寶物和撤離點每趟都換位置，還有停電、大霧、下雨等狀況。飛撲時時間會變慢。貓窩可以走來走去，有倉庫和買賣，賺的錢可以升級貓窩，第二張地圖是起司工廠。第三張地圖是老鼠大飯店，要躡手躡腳別吵醒大家。還有通緝要犯、自己挑的加辣規則和十二隻走失的小貓。另一種玩法「鬧到天亮」：老鼠一波一波來，每過一波從三個怪招挑一個，二十五種怪招可以疊，每晚都不一樣。三隻貓打法不同：灰叔落地會震暈老鼠，小黑會留下紙板替身。救回來的小貓可以帶出門，十二隻各有絕活，一起出門會長大。羊毛氈手作風格，搞笑可愛，類似搜打撤（extraction shooter）遊戲。電腦和手機都能玩。有中文和英文，看瀏覽器語言，也能自己切換。">
+<link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -30,11 +29,11 @@
   <button id="bd"><svg viewBox="0 0 48 48"><path d="M24 27c6 0 11 5 11 9.500S30 42 24 42s-11-1-11-5.500S18 27 24 27z"/><ellipse cx="10.500" cy="22" rx="4.500" ry="6"/><ellipse cx="19" cy="13.500" rx="4.700" ry="6.500"/><ellipse cx="29" cy="13.500" rx="4.700" ry="6.500"/><ellipse cx="37.500" cy="22" rx="4.500" ry="6"/></svg><span>飛撲</span><em id="bdn">2</em></button>
   <button id="br">換彈</button><button id="bq">換槍</button><button id="bh">吃罐頭</button><button id="bw" hidden>鬍鬚<em id="bwn"></em></button><button id="bf" hidden>丟魚</button><button id="bz" hidden>煙霧<em id="bzn"></em></button>
 </div>
-<div id="start"><div class="t"><h1>貓咪<br>搜打撤</h1><p class="sub">老鼠幫佔了魚市場。衝進去，搜東西，跳進紙箱撤離。</p><div id="cats" role="radiogroup" aria-label="選一隻貓"></div><p id="catd"></p><button id="go" disabled>載入中</button><p id="keys"></p></div></div>
-<div id="pause" class="pan" hidden><div class="in"><h2>先休息一下</h2><p id="how"></p><div id="pl" hidden></div><ul id="lg"><li><i class="l1"></i>白圈：有東西要掉下來</li><li><i class="l2"></i>紅圈：馬上會打到，範圍就是這麼大</li><li><i class="l3"></i>紅線：老鼠正在瞄準或要衝過來</li><li><i class="l4"></i>綠圈和綠箭頭：撤離的紙箱，站 8 秒</li><li><i class="l5"><u></u><u></u><u></u><u></u></i>白、藍、紫、金：越後面越值錢</li><li><i class="l6">?</i><i class="l7">!</i>問號快看到你了，驚嘆號發現你了</li></ul><ul id="lg2" class="lgx"><li><i class="m1a"></i>地上的扇形是老鼠看得到的地方，黃色在懷疑，紅色在追你</li><li><i class="m1b"></i>粉紅虛線圈是魚腥味，狗走進來就聞得到</li><li><i class="m1c">…</i>沒發現你</li><li><i class="m1d">聞</i>巡邏犬，會追著魚跑，丟一條魚就停下來吃</li><li><i class="m1e">★</i>鬍鬚感應到值錢的箱子</li><li><i class="m1g"></i>貓砂煙霧：躲進去老鼠看不到，狗聞不到</li><li><i class="m1f">●</i>●藍、◆紫、★金，跟顏色一樣意思</li></ul><div id="vols" class="vols"></div><div id="fxo"><button id="fx1" aria-pressed="true">畫面震動</button><button id="fx2" aria-pressed="true">受傷紅邊</button></div><button id="res2">繼續</button><button id="quit" class="g">回標題</button></div></div>
+<div id="start"><button id="lang"></button><div class="t"><h1>貓咪<br>搜打撤</h1><p class="sub">老鼠幫佔了魚市場。衝進去，搜東西，跳進紙箱撤離。</p><div id="cats" role="radiogroup" aria-label="選一隻貓"></div><p id="catd"></p><button id="go" disabled>載入中</button><p id="keys"></p></div></div>
+<div id="pause" class="pan" hidden><div class="in"><h2>先休息一下</h2><p id="how"></p><div id="pl" hidden></div><ul id="lg"><li><i class="l1"></i>白圈：有東西要掉下來</li><li><i class="l2"></i>紅圈：馬上會打到，範圍就是這麼大</li><li><i class="l3"></i>紅線：老鼠正在瞄準或要衝過來</li><li><i class="l4"></i>綠圈和綠箭頭：撤離的紙箱，站 8 秒</li><li><i class="l5"><u></u><u></u><u></u><u></u></i>白、藍、紫、金：越後面越值錢</li><li><i class="l6">?</i><i class="l7">!</i>問號快看到你了，驚嘆號發現你了</li></ul><ul id="lg2" class="lgx"><li><i class="m1a"></i>地上的扇形是老鼠看得到的地方，黃色在懷疑，紅色在追你</li><li><i class="m1b"></i>粉紅虛線圈是魚腥味，狗走進來就聞得到</li><li><i class="m1c">…</i>沒發現你</li><li><i class="m1d">聞</i>巡邏犬，會追著魚跑，丟一條魚就停下來吃</li><li><i class="m1e">★</i>鬍鬚感應到值錢的箱子</li><li><i class="m1g"></i>貓砂煙霧：躲進去老鼠看不到，狗聞不到</li><li><i class="m1f">●</i>●藍、◆紫、★金，跟顏色一樣意思</li></ul><div id="vols" class="vols"></div><div id="fxo"><button id="fx1" aria-pressed="true">畫面震動</button><button id="fx2" aria-pressed="true">受傷紅邊</button></div><div id="lgo" class="vols"></div><div id="pbt"><button id="res2">繼續</button><button id="quit" class="g">回標題</button></div></div></div>
 <div id="bagp" class="pan" hidden><div class="in"><h2 id="bagh">背包</h2><p id="bagi"></p><div id="bagl"></div><button id="bagx">收好</button></div></div>
 <div id="mapp" class="pan" hidden><div class="in"><canvas id="mapc" aria-label="魚市場地圖"></canvas><p>走過的地方才看得清楚。綠色箭頭是撤離點，灰色的還沒開。</p><button id="mapx">關掉地圖</button></div></div>
-<div id="end" class="pan" hidden><div class="in"><h2 id="eh"></h2><p id="ep"></p><div id="efst" hidden><b>第一次成功撤離！</b><span>窗邊掛好你帶回來的第一條魚乾了，回貓窩看看。</span></div><div id="loot"></div><div id="esum"></div><p id="ewhy"></p><p id="ejob"></p><p id="ewant"></p><p id="ekit"></p><div id="epal"></div><div id="stats"></div><div id="enext"></div>
+<div id="end" class="pan" hidden><div class="in"><h2 id="eh"></h2><p id="ep"></p><div id="efst" hidden><b>第一次成功撤離！</b><span>窗邊掛好你帶回來的第一條魚乾了，回貓窩看看。</span></div><div id="loot"></div><div id="esum"></div><p id="ewhy"></p><p id="ejob"></p><p id="ewant"></p><p id="ekit"></p><div id="epal"></div><div id="stats"></div><div id="enear"></div><div id="enext"></div>
   <div id="esell" hidden><p></p><button id="sellnow"></button></div><div class="bt"><button id="again2" hidden>再鬧一晚</button><button id="again">回貓窩</button><button id="again3" class="g" hidden>從頭再學一次</button></div></div></div>
 <div id="pick" class="pan" hidden><div class="in"><h2 id="pkh"></h2><p id="pkp"></p><div id="cards"></div><div class="bt"><div id="own"></div><button id="leave" class="g"></button></div></div></div>
 <div id="prep" class="pan" hidden><div class="in"><div class="ph"><h2 class="sr">阿橘的貓窩</h2><div id="tabs" role="tablist"><button role="tab" id="t1" aria-selected="true" aria-controls="p1">出發</button><button role="tab" id="t5" aria-selected="false" aria-controls="p5">買賣</button><button role="tab" id="t6" aria-selected="false" aria-controls="p6">倉庫</button><button role="tab" id="t2" aria-selected="false" aria-controls="p2">升級</button><button role="tab" id="t3" aria-selected="false" aria-controls="p3">挑戰</button><button role="tab" id="t4" aria-selected="false" aria-controls="p4">小貓</button><button role="tab" id="t7" aria-selected="false" aria-controls="p7">戰績</button></div><b id="cash2">$0</b><button id="px" aria-label="收起選單，在貓窩裡走走"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
@@ -58,7 +57,12 @@
 <div id="coach" hidden><i></i><div role="dialog" aria-label="貓窩介紹"><p id="ctx"></p><button id="cn">下一個</button><button id="cx" class="g">不用介紹了</button></div></div>
 <div id="sv" role="status" hidden></div>
 <div id="fail" class="pan" hidden><div class="in"><h2>有東西沒載入</h2><button onclick="location.reload()">重新載入</button></div></div>
+<div id="nogl" class="pan" hidden><div class="in"><h2>這裡畫不出 3D</h2><p>這個遊戲要用 WebGL。請打開瀏覽器設定裡的硬體加速，或換一個瀏覽器再試。</p><button onclick="location.reload()">再試一次</button></div></div>
+<div id="lost" class="pan" hidden><div class="in"><h2>畫面中斷了</h2><p>顯示卡休息了一下，正在接回來。進度都有存。</p><button onclick="location.reload()">重新載入</button></div></div>
 <script>addEventListener('error',function(e){if(e.target&&e.target.tagName==='SCRIPT')document.getElementById('fail').hidden=false},true)</script>
+<script src="lang.js"></script>
+<script src="i18n.js"></script>
+<script>window.NOGL=!(function(){try{var c=document.createElement('canvas');return c.getContext('webgl2')||c.getContext('webgl')}catch(e){return null}})();if(NOGL)document.getElementById('nogl').hidden=false</script>
 <script src="three.min.js"></script>
 <script src="config.js"></script>
 <script src="save.js"></script>

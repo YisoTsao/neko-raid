@@ -1,0 +1,602 @@
+601|Unstoppable!
+602|Too salty. One star.
+603|Good night. Sweet dreams.
+604|Boss, you need a diet.
+605|I give up! Don't catch me!
+606|Scared off!
+607|Its lid slipped!
+608|When you see the red line, get behind a wall. It runs away if you get close
+609|Turrets look back and forth. Stomp one from above to shut it down
+610|Get over here!
+611|White circles show where things land. Red means it's about to blow
+612|Swipe!
+613|Stomp!
+614|Perfect! Extra damage!
+615|Jammed...
+616|Bank shot!
+617|Crash!
+618|Cheese smashed!
+619|Got it! Now escape with it
+620|You have the hat. Head for an exit box
+621|Ammo +{0}
+622|Can +1
+623|Bag is full
+624|Life +1
+625|All lives back!
+626|Lives restored
+627|The whole gang is back. Get out!
+628|Everyone's up
+629|Snoring: safe to shoot
+630|Noise
+631|{0|life|lives} left
+632|★
+633|Lost {0}
+634|Woken up
+635|Still asleep
+636|Job: {0}  {1}
+637|Job done! Escape to get paid!
+638|Move with your left thumb
+639|{0} to move, mouse to aim
+640|Push your right thumb toward a target to aim and shoot
+641|Hold the left button to shoot. Try the cans on the crates
+642|Tap Reload, then again in the bright zone for extra damage
+643|Press R to reload, then again in the bright zone for extra damage
+644|Tap Pounce. You can jump over low crates
+645|Press Space to pounce. You can jump over low crates
+646|You found a gun! Tap Swap to switch
+647|You found a gun! Press 1, 2 or Q to switch
+648|Stand next to a box to search it
+649|Colors show value: white, blue, purple, gold
+650|If you're knocked out, you lose your bag and any guns you found, and only get a little money
+651|Tap Whiskers to sense who's nearby and where the good stuff is
+652|Press C to sense who's nearby and where the good stuff is
+653|If a rat hides behind a crate, pounce over and stomp it. You can't be hit in mid-air
+654|Follow the green arrow to an exit and stand in the green ring for 8 seconds
+655|Tap Reload again in the bright zone
+656|Press R again in the bright zone
+657|The Skater Rat is about to charge. Let it hit a wall
+658|The lid blocks bullets. Pounce and stomp, or go around the back
+659|Low on lives! Tap Eat
+660|Low on lives! Press F to eat a can
+661|Wave {0}, {1} left
+662|Bag full. Swap for better loot, or escape
+663|Bag full. Head for an exit box
+664|Everyone's asleep. Keep quiet
+665|More rats keep coming. Get out
+666|The whole gang is coming back soon
+667|Grab loot, then get to an exit box
+668|{0}
+669|Blocked
+670|Searching: {0}
+671|Opening the lid. Hold on!
+672|Filling the balloon. Hold on!
+673|Safe {0}s
+674|Nobody sees you
+675|R
+676|!
+677|Hat
+678|Opening cage
+679|No ammo
+680|Progress not saved
+681|${0}, {1|escape|escapes}
+682|This browser can't save right now. Your progress will be lost when you close the page.
+683|Try again
+684|Your old save can't be read, so this looks like a fresh start. Please wait before you play.
+685|Your old save is back ({0}). The current one has {1}. Which one do you want?
+686|Use the old one
+687|Use the current one
+688|Your save was damaged, so it was restored from the backup.
+689|OK
+690|Your save was damaged and can't be restored, so you'll start over. The damaged file is still kept.
+691|You left in the middle of your last trip, so the ${0} you spent on gear is back.
+692|Progress saved.
+693|Move on the left. Push toward a target on the right to shoot.
+694|<kbd>{0}</kbd> move  <kbd>Mouse</kbd> aim, hold to shoot<br><kbd>Space</kbd> pounce  <kbd>R</kbd> reload  <kbd>F</kbd> eat a can  <kbd>T</kbd> smoke  <kbd>1</kbd><kbd>2</kbd> switch guns
+695|<br>Tap Sort to drop things. Tap the small map to see all of it.
+696|<br><kbd>E</kbd> take or swap  <kbd>C</kbd> whisker sense  <kbd>G</kbd> throw a fish  <kbd>B</kbd> bag  <kbd>M</kbd> map
+697|Pays ${0}
+698|{0}: {1}
+699|Unlock
+700|Lock
+701|Locked
+702|Opens after {0|escape|escapes}. {1} to go
+703|<em>A kitten is crying</em>
+704|You go in {0}{1}.
+705|. You'll find out where the exits are once you're inside
+706|Exits: {0}
+707|Safes: {0}, guarded by {1}
+708|Raid
+709|Grab loot, get home alive
+710|Till Dawn
+711|Best: {0|wave|waves}
+712|How many waves can you last?
+713|<em>New mode</em>
+714|Start
+715|Rats dig out of the ground, more in every wave.
+716|After each wave, pick one of three silly tricks. They stack up.
+717|Dawn comes after wave {0}. Go home with the money any time, but a knockout costs you half.
+718|Tricks seen
+719|Not seen yet
+720|Level {0} of 3
+721|Fully upgraded
+722|Needs {0}
+723|{0}, max level
+724|Upgrade {0}, ${1}
+725|Max
+726|Buy? ${0}
+727|Tap the floor to walk. Tap a cat or a stall to open it
+728|<kbd>{0}</kbd> walk  <kbd>E</kbd> open  or just click
+729|I want to go too!
+730|Any dried fish left?
+731|Shh... I'm practicing my sneaking.
+732|I cut out that cardboard decoy myself.
+733|Come see me if you're hurt. I have plenty of cans.
+734|Bring it all here, I'll weigh it!
+735|Coo coo! The jobs are up on the board.
+736|Coo, I'll keep your locked job for you.
+737|{0} is going out!
+738|Meow.
+739|Send {0}
+740|Say hi
+741|Target: {0}
+742|Spice {0}, money x{1}
+743|, 
+744|, {0}
+745| or 
+746|, with {0} or more spicy rules
+747|, any time
+748|{0|kitten|kittens}
+749|Pick a kitten to take on your next trip{0}. Kittens grow when they travel with you.
+750|, two at most
+751|The Rat Gang keeps them in cages. Find one, carry it on your back and escape, and it will move into your den.
+752|{0} grown up
+753|You can take two kittens at once
+754|12 grown up
+755|A kitten hat for you{0}
+756|, {0} so far
+757|{0}. {1}.
+758|Now: {0}. Next: {1}
+759|You can hear it
+760|Not found yet
+761|{0} will come along
+762|Take a kitten along
+763|Each one has its own trick
+764|Pick
+765|Opens after {0|escape|escapes}. You have {1}. Seven wanted rats live here, and you can make the game harder to earn more.
+766|Catch the four in the<br>Market and Factory first
+767|Caught<br>
+768|{0} more spicy
+769|None yet
+770|{0}No hat
+771|Not yet
+772|Rooster Hat
+773|Family Wreath
+774|Kitten Hat
+775|Welcome home. What you brought back is in Storage. Sell it to get money.
+776|You can walk around the den. If you're in a hurry, these buttons do everything, too.
+777|Hammy buys your loot and Uncle Ash sells guns. Buttons that spend money need two presses.
+778|Choose the guns and cans for this trip. A knockout wears your gear down, but you won't lose it.
+779|Pick a mode. In Raid you grab loot and get home alive. In Till Dawn you see how many waves you can last.
+780|Change cats here. Each one plays differently.
+781|Pick a map. More maps open as you escape more often.
+782|Check today's conditions and where you go in.
+783|Pick a job. You get paid if you do it and make it home. Lock one to keep it.
+784|Pick one bonus for each trip.
+785|This is what you're taking. Use the buttons here to change or buy gear.
+786|Rescued kittens can come with you.
+787|Spend your money on your home here. Upgrades last forever, and you'll see the room change.
+788|Want a harder game and more money? Hunt wanted rats and add spicy rules here.
+789|All the kittens you've found are here.
+790|Press here when you're ready. Pause any time to see what the symbols mean.
+791|Next ({0} left)
+792|Trip total
+793|the new map {0}
+794|the lost kittens
+795|Challenges with wanted rats and spicy rules
+796|{0} at Uncle Ash's
+797|{0} more to unlock {1}
+798|You can afford the {0} upgrade
+799|{0}: {1}
+800|${0} more for the {1} upgrade
+801|Next unlock
+802|You still had {0|can|cans} left. When you're low on lives, {1}. 
+803|tap Eat
+804|press F
+805|Knocked out by {0}. 
+806|{0}. {1}
+807|{1} of {0} shots hit, {2}% accuracy
+808|no shots fired
+809|Sold for ${0}. You now have ${1}.
+810|You have ${0}. There are things to sell in Storage.
+811|You got away!
+812|Knocked out...
+813|Took {0}. Your loot is in Storage. Sell it to get money.
+814|{0}{1}. You now have ${2}.
+815|The rats took {1}the ${0} of loot in your bag
+816|some of 
+817|Luckily you weren't carrying much
+818|, and the {0} you found
+819|Loot brought home
+820|Loot you dropped
+821|{0} bonus
+822|Spicy rules
+823|Nobody woke up
+824|Job: {0}{1}
+825| (not done)
+826|Bounty: {0}
+827|Saved by the Treasure Box: {0}
+828|Sympathy money
+829|{0} added to Storage.
+830|{0}{1}.
+831|You keep your gear, but it's more worn: 
+832| at {0}%
+833| is broken, needs repair
+834|Storage was full, so the {0} cheapest items were sold for ${1}.
+835|Caught {0} for a ${1} bounty. {2}
+836|You got the {0}, and you're already wearing it.
+837|{0}'s hat got lost on the way. Try again next time.
+838|{0} got away this time.
+839|{0} is home! {1}{2}{3}
+840|All twelve kittens are here. A family wreath for you. 
+841|{0} still out there. 
+842|The kittens' gift: {0}. 
+843|{0} will come along on your next trip.
+844|{0} was caught again. You can save it next time.
+845|{0|rat|rats} chased off, {1|mid-air knockout|mid-air knockouts}, {2|stomp|stomps}, {3}. {4}{5}{6}
+846|You carried up to ${0}. 
+847|Best trip: ${0}. 
+848|No escapes yet. 
+849|{0}, spiciest escape: {1|rule|rules}.
+850|Growth {0} of {1}
+851|That trip was too short for {0} to grow
+852|{0} {1}! {2}.
+853|{0} grew a little. {1|trip|trips} until {2}
+854|<p class="gw"><span>3 kittens are grown up. You can now take two at once.</span></p>
+855|All twelve are grown up. You got the Kitten Hat, and you're already wearing it.
+856|Exits this trip: {0}{1}{2}
+857| (opens at {0})
+858|Your target is {0}. Follow the purple arrow
+859|<br>A kitten is crying. Follow the Mew arrow
+860|The rats followed you. The party moves here
+861|Rats will dig out of the ground
+862|Pick another gun
+863|Which gun tonight?
+864|Wave {0} cleared. Pick a trick
+865|Endless ammo, but you still have to reload.
+866|You partied all night. Take the money home, or pick a trick and keep going. The rats will get tougher and tougher.
+867|Level {0}
+868|<em>First time</em>
+869|With {0}: {1}
+870|Go home with ${0}
+871|Hits hardest up close, nine pellets at once
+872|Bullets bounce off walls and find rats
+873|Goes through everything in a line
+874|One big, slow shot
+875|The party moves on!
+876|You made it till dawn!
+877|You lasted {0|wave|waves}!
+878|{0}. {1} You now have ${2}.
+879|You brought home ${0}
+880|Knocked out, so you only keep half the money, ${0}
+881|New record!
+882|Your best night is {0|wave|waves}.
+883|Earned tonight
+884|Knocked out, half lost
+885|Your first dawn! You got the Rooster Hat, and you're already wearing it.
+886|Level {0}
+887|{0|rat|rats} chased off, {1|stomp|stomps}, {2} of partying. Tricks seen: {3} of {4}.
+888|High
+889|Low
+890|Off
+891|Music: {0}
+892|Sound: {0}
+893|{0}.
+894|Weak spot: {0}.
+895|No record
+896|{0|escape|escapes}
+897|through the street drain
+898|through the north drain
+899|North Gate
+900|outside the cold room
+901|behind the warehouse
+902|the fishing nets
+903|Cold Room
+904|through the loading door
+905|through an air vent
+906|through the skylight
+907|Loading Bay
+908|Main Hall
+909|outside the aging room
+910|the kitchen back door
+911|Boiler Room
+912|Aging Room
+913|Kitchen
+914|in a laundry basket
+915|through the front door
+916|through a banquet hall window
+917|West Hallway
+918|East Hallway
+919|Front Door
+920|Royal Suite
+921|Room 3
+922|Room 1
+923|All kinds of rats
+924|Skate crew
+925|Pot lid band
+926|Cheese fight
+927|Lots of little ones
+928|Big chunky rats
+929|SMG squad
+930|Glue squad
+931|Lights out
+932|Alarm squad
+933|A Golden Rat passes by
+934|A wanted rat joins the party
+935|Shedding Bullets
+936|Hits burst into 2 little fur balls
+937|3 fur balls
+938|4 fur balls
+939|Yarn Bullets
+940|Bullets bounce off walls once and find rats
+941|2 bounces, each hurts more
+942|3 bounces
+943|Fish Skewer
+944|Bullets go through 1 rat
+945|Through 2 rats
+946|Through 4 rats
+947|Fleas
+948|Hits give rats fleas, which jump to the next rat
+949|Fleas bite harder
+950|Fleas jump to two rats
+951|Tuna Finale
+952|The last bullet in a clip is a tuna blast
+953|A bigger tuna
+954|A huge tuna
+955|Tail Gun
+956|You also shoot backward
+957|You shoot in four directions
+958|Cross-eyed
+959|1 extra crooked bullet per shot
+960|2 extra bullets
+961|3 extra bullets
+962|Too Many Snacks
+963|Get chubby: 2 more lives, heavier stomps, a bit slower
+964|Chubbier, 2 more lives
+965|Round as a ball, 2 more lives
+966|Belly Flop
+967|Landing knocks down rats nearby
+968|Farther and harder
+969|The whole street shakes
+970|Stinky Pounce
+971|Pounces leave a stinky cloud
+972|Stinkier
+973|So stinky it makes them cry
+974|Hairball
+975|Landing drops a hairball that blows up when stepped on
+976|A bigger hairball
+977|A huge hairball
+978|Spring Legs
+979|1 more pounce, and faster recharge
+980|Another pounce, even faster
+981|Flying Cat
+982|Stay in the air longer, and mid-air shots hurt more
+983|Even longer, even more damage
+984|Kitten Helpers
+985|A kitten follows you and throws yarn balls
+986|Two kittens
+987|Three kittens
+988|Salted Fish Guard
+989|2 salted fish circle you and slap rats
+990|3 salted fish
+991|5 salted fish
+992|Fur Explosion
+993|When you're hit, sharp fur flies in all directions
+994|More fur
+995|All your fur
+996|Cool Reload
+997|Hit the bright zone and nearby rats faint
+998|Wider, gives back a pounce, and the next clip hurts more
+999|Big Meow
+1000|You yell every 8 seconds and stun nearby rats
+1001|Every 6 seconds
+1002|Every 4 seconds
+1003|Rat Bowling
+1004|Knocked out rats fly into other rats
+1005|They hit harder
+1006|A perfect strike
+1007|Popcorn
+1008|30% of knocked out rats explode into popcorn
+1009|60% explode
+1010|All of them explode
+1011|Lucky Paw
+1012|40% more money, and more cans
+1013|Another 40% money, even more cans
+1014|Hungry
+1015|3 fewer lives, 45% more damage
+1016|2 fewer lives, 35% more damage
+1017|Night Zoomies
+1018|Run and shoot faster for 2.5 seconds after a knockout
+1019|Wilder zoomies
+1020|Can't stop
+1021|Winter Static
+1022|Every 5 hits, zap 2 rats nearby
+1023|Every 4 hits, zap 3 rats
+1024|Every 3 hits, zap 4 rats
+1025|Midnight Snack
+1026|3 lives back now, and 1 more after every wave
+1027|3 more lives, and another 1 after every wave
+1028|Salted fish spread fleas, too
+1029|The kittens' yarn balls bounce, too
+1030|Popcorn sets the stinky cloud on fire
+1031|Tuna blasts set the stinky cloud on fire
+1032|The chubbier you are, the wider the shake
+1033|Bowled rats explode on impact
+1034|Yelling starts the zoomies, too
+1035|Here comes the Rat King
+1036|Here comes {0}
+1037|Warm-up
+1038|tiny
+1039|got stronger
+1040|is all grown up
+1041|Ankle Biter
+1042|Chomp!
+1043|When you reload, it runs over and bites the nearest rat
+1044|Holds for 1.2 seconds
+1045|Bites more often and longer
+1046|Then bites another rat
+1047|Night Eyes
+1048|When you stand still, it spots rats behind walls and your next shot hurts more
+1049|Next shot does 1.6x damage
+1050|Spots them faster and farther
+1051|Next shot does 2.2x damage
+1052|Bubbles
+1053|Blub blub!
+1054|When you lose a life, it wraps nearby rats in bubbles
+1055|Wraps 2 rats
+1056|Wraps 3 rats, more often
+1057|Wraps 4 rats, for longer
+1058|Pudding Pad
+1059|Landing leaves a pudding. Pounce from it for free
+1060|Lasts 4 seconds
+1061|More often, lasts longer
+1062|Stomps from the pudding hurt more
+1063|Cheese Bait
+1064|Cheese!
+1065|When you search or eat, it throws cheese to lure rats away
+1066|Lures for 2.5 seconds
+1067|More often, from farther away
+1068|So spicy the rats breathe fire
+1069|Fireball
+1070|Whoosh!
+1071|When you hit the bright zone, it spits a small fireball
+1072|A small blast
+1073|A stronger blast
+1074|Two fireballs at once
+1075|Jelly Shield
+1076|Bloop!
+1077|When you reload, search or eat, it blocks bullets for you
+1078|Blocks 1 bullet
+1079|Blocks 2 bullets
+1080|Blocks 3 bullets
+1081|Sneeze
+1082|Achoo!
+1083|When you stomp a rat, it blows away the rats and bullets nearby
+1084|Blows away bullets and pushes rats
+1085|More often and farther
+1086|Bullets fly back at the rats
+1087|Pillow Shot
+1088|Hold your fire and your next shot becomes a silent pillow that puts rats to sleep
+1089|Wait 3 seconds, sleeps 2 seconds
+1090|Wait only 2.2 seconds
+1091|The rat next to it falls asleep, too
+1092|Fetch
+1093|Got it!
+1094|It runs off and fetches things for you
+1095|Up to 8 meters away
+1096|Faster and farther
+1097|Finds an extra item when rats go down
+1098|Rolling Ball
+1099|Roll...
+1100|When you pounce, it rolls ahead and knocks down rats
+1101|Rolls 6 meters
+1102|More often, hits harder
+1103|Rolls back again, too
+1104|Royal Bite
+1105|A royal treat!
+1106|Eat cans faster together, then shoot faster
+1107|Shoot faster for 5 seconds
+1108|Shoot faster for 8 seconds
+1109|1 extra can every trip
+1110|Not for sale
+1111|In stock after {0|escape|escapes}. {1} to go
+1112|You already have a gun
+1113|You can't hold more
+1114|You need ${0} more
+1115|You need {1} more {0}
+1116|First escape
+1117|10 escapes
+1118|30 escapes
+1119|Bring home $1000 in one trip
+1120|10 jobs done
+1121|Own all five guns
+1122|10 home upgrades
+1123|Every home upgrade
+1124|Rescue 12 kittens
+1125|Catch 7 wanted rats
+1126|Last 12 waves in Till Dawn
+1127|Complete the collection
+1128|MIND THE CHEESE
+1129|COLD ROOM: BOSS ASLEEP
+1130|TODAY'S FISH: ALL MINE
+1131|Neko Raid
+1132|Pounce
+1133|Reload
+1134|Swap
+1135|Eat
+1136|Whiskers
+1137|Fish
+1138|Smoke
+1139|Neko
+1140|The Rat Gang took over the fish market. Get in, grab the loot, and jump into a box to escape.
+1141|Loading
+1142|Take a break
+1143|White circle: something is about to land here
+1144|Red circle: about to hit, exactly this big
+1145|Red line: a rat is aiming or about to charge
+1146|Green ring and arrow: the exit box. Stand there for 8 seconds
+1147|White, blue, purple, gold: from cheap to valuable
+1148|Question mark: a rat almost sees you. Exclamation mark: it does
+1149|The fan on the ground is what a rat can see. Yellow is suspicious, red is chasing you
+1150|The pink dashed ring is your fish smell. Dogs inside it can smell you
+1151|Hasn't noticed you
+1152|Guard dog. It chases fish. Throw one and it stops to eat
+1153|Your whiskers sense a valuable box
+1154|Litter Smoke: rats can't see you inside, and dogs can't smell you
+1155|● blue, ◆ purple, ★ gold: same meaning as the colors
+1156|Screen shake
+1157|Red edges when hit
+1158|Resume
+1159|Main menu
+1160|Close
+1161|Places you've walked are clear. Green arrows are exits. Gray ones aren't open yet.
+1162|Close map
+1163|Your first escape!
+1164|Your first dried fish is hanging by the window. Go home and take a look.
+1165|Party again
+1166|Go home
+1167|Show me again
+1168|The cat den
+1169|Shop
+1170|Upgrade
+1171|Challenge
+1172|Pick a job
+1173|A locked job stays for next time
+1174|Pick a bonus
+1175|Your gear
+1176|Most wanted
+1177|Catch one and escape to get its hat
+1178|Pick as many as you like
+1179|Tutorial
+1180|Next
+1181|Skip
+1182|Something didn't load
+1183|Reload
+1184|Can't draw 3D here
+1185|This game needs WebGL. Turn on hardware acceleration in your browser settings, or try another browser.
+1186|The picture stopped
+1187|The graphics card took a break and is reconnecting. Your progress is saved.
+1188|Game screen
+1189|Lives left
+1190|Sound
+1191|Pause
+1192|Small map
+1193|Choose a cat
+1194|Fish market map
+1195|Close the menu and walk around the den
+1196|Game mode
+1197|Who goes
+1198|Where to go
+1199|Jobs
+1200|Trip bonus
+1201|Quick menu
+1202|Home tour

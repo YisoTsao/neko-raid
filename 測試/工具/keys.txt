@@ -1,0 +1,1202 @@
+灰叔	config.js:9
+阿橘	config.js:9
+小黑	config.js:9
+小花	config.js:9
+藍灰貓	config.js:9
+阿虎	config.js:9
+落地像大石頭	config.js:14
+多 3 條命，落地會震暈老鼠、壓爛木箱	config.js:14
+跑得慢，只能飛撲 1 次，很大聲	config.js:14
+什麼都會	config.js:15
+飛撲時間變慢，踩老鼠會踩暈	config.js:15
+沒有特別弱的地方	config.js:15
+來無影去無蹤	config.js:16
+飛撲留下紙板替身騙老鼠，偷襲更痛，槍聲小	config.js:16
+少 3 條命，踩得比較輕	config.js:16
+躲在箱子後面，等牠射完再探頭打	config.js:21
+牠一次射很多發，飛撲過去踩牠最快	config.js:21
+正面打不動，繞到背後或飛撲踩牠	config.js:21
+地上亮白圈就快走開，變紅就要炸了	config.js:21
+牠蹲下來就是要衝了，往旁邊閃，讓牠撞牆	config.js:21
+看到紅線就往旁邊閃，或躲到貨櫃後面。靠近牠就沒轍了	config.js:22
+被黏住就飛撲掙脫，看到白圈先走開	config.js:22
+砲台會左右看，趁牠轉頭從上面踩下去	config.js:22
+先打鬧鐘鼠，不然會越來越多隻	config.js:22
+牠射完槍會過熱，那時候再靠近打	config.js:22
+先躲滾過來的起司和白圈，牠喘氣時再打	config.js:22
+地上變紅就飛撲跳開，牠睡著再打	config.js:22
+正面的子彈會彈回來，繞到背後打	config.js:23
+兩隻要一起打倒，先離牠們遠一點	config.js:23
+看腳印找牠，牠現身才打得到	config.js:23
+騙牠撞牆，翻車了再打	config.js:23
+轉身背對牠，牠探頭再打	config.js:23
+戴金色皇冠的才是真的，躲開牠滾過來	config.js:23
+滾動的大起司	config.js:24
+飛撲跳過去，或開槍打碎它	config.js:24
+蒸氣孔	config.js:24
+聽到嘶聲、孔變紅就離開	config.js:24
+爆開的汽水桶	config.js:24
+打汽水桶之前先站遠一點	config.js:24
+老鼠掉的炸彈	config.js:24
+打倒老鼠之後，離牠遠一點	config.js:24
+自己的鮪魚砲	config.js:24
+鮪魚砲要離遠一點才開	config.js:24
+罐頭手槍	config.js:33
+嗒嗒衝鋒槍	config.js:34
+大聲公散彈槍	config.js:35
+毛線彈跳槍	config.js:36
+逗貓雷射	config.js:37
+鮪魚砲	config.js:38
+枕頭槍	config.js:39
+手槍鼠	config.js:42
+連發鼠	config.js:43
+鍋蓋鼠	config.js:44
+起司鼠	config.js:45
+滑板鼠	config.js:46
+黏膠鼠	config.js:47
+自動砲台	config.js:48
+狙擊鼠	config.js:49
+巡邏犬	config.js:50
+起司大廚	config.js:51
+鬧鐘鼠	config.js:52
+打呼大王	config.js:53
+夢遊鼠	config.js:55
+紙箱鼠	config.js:56
+鏡子鼠	config.js:57
+大吉	config.js:58
+小吉	config.js:59
+影子鼠	config.js:60
+鐵頭	config.js:61
+鼠王	config.js:62
+分身	config.js:63
+金老鼠	config.js:64
+鼠老大	config.js:65
+6 分鐘內撤離	config.js:75
+全程最多掉 6 條命	config.js:75
+帶出 5 樣藍色以上的東西	config.js:75
+普通的一天	config.js:93
+老鼠照常巡邏，沒有什麼特別的。	config.js:93
+魚市場停電	config.js:94
+你看不遠，老鼠也看不遠。小心手電筒的光。	config.js:94
+海上起大霧	config.js:95
+走近才看得到老鼠，牠們也一樣。	config.js:95
+下大雨	config.js:96
+地上很滑，煞不住腳。雨聲大，老鼠比較聽不到槍聲。	config.js:96
+起司大會	config.js:97
+起司鼠特別多，別站著不動。	config.js:97
+滑板比賽	config.js:98
+滿街都是滑板鼠，騙牠們去撞牆。	config.js:98
+新鮮魚貨到了	config.js:99
+每個箱子多一樣，還更值錢。老鼠大隊會提早回來。	config.js:99
+老大的弟弟來了	config.js:100
+今天有兩隻鼠老大，也有兩個保險箱。	config.js:100
+半空中擊倒 3 隻老鼠	config.js:103
+踩到 4 隻老鼠	config.js:103
+打倒一隻鼠老大	config.js:104
+翻完一個保險箱	config.js:104
+換彈按中亮格 4 次	config.js:105
+打爆 5 顆西瓜	config.js:105
+讓滑板鼠撞牆 1 次	config.js:106
+趕跑 12 隻老鼠	config.js:106
+2 分鐘內撤離	config.js:107
+全程最多掉 4 條命	config.js:107
+帶出 3 樣藍色以上的東西	config.js:108
+打碎 4 塊大起司	config.js:109
+拆掉 2 座自動砲台	config.js:109
+悄悄踩昏 4 隻睡著的老鼠	config.js:110
+撤離前沒吵醒整間飯店	config.js:110
+魚骨頭	config.js:114
+毛線球	config.js:114
+空罐頭	config.js:114
+小魚乾	config.js:115
+逗貓棒	config.js:115
+鮮奶	config.js:115
+木天蓼	config.js:116
+鮪魚肚	config.js:116
+金鈴鐺	config.js:117
+招財貓	config.js:117
+罐頭蓋	config.js:119
+鯖魚	config.js:119
+小齒輪	config.js:119
+鼠幫金牙	config.js:119
+貓眼石	config.js:119
+金魚王	config.js:119
+小起司輪	config.js:121
+松露起司	config.js:121
+金湯匙	config.js:121
+起司王冠	config.js:121
+小香皂	config.js:123
+毛巾天鵝	config.js:123
+金房卡	config.js:123
+月亮吊墜	config.js:123
+垃圾桶	config.js:125
+木箱	config.js:126
+冰箱	config.js:127
+保險箱	config.js:128
+魚貨	config.js:133
+雜貨	config.js:133
+貴重品	config.js:133
+魚價正好	config.js:140
+帶回來的魚多賣三成	config.js:140
+大背包	config.js:140
+背包多 2 格	config.js:140
+阿倉請客	config.js:140
+多一個罐頭	config.js:140
+保養好了	config.js:140
+帶去的裝備這趟不會磨損	config.js:140
+小黑的情報	config.js:140
+一進去就看得到整張地圖	config.js:140
+內應	config.js:140
+撤離點早 60 秒開	config.js:140
+洗過澡	config.js:140
+魚腥味少一半	config.js:140
+老鼠魚市場	config.js:144
+市場	config.js:144
+很大一張，越裡面越危險，也越值錢。	config.js:144
+地上很滑，煞不住腳。雨聲大，老鼠比較聽不到槍聲，魚腥味也淡一半。	config.js:144
+起司工廠	config.js:145
+工廠	config.js:145
+東西更貴，老鼠更兇。	config.js:145
+工廠停電	config.js:146
+蒸氣外洩	config.js:146
+整間都是蒸氣，走近才看得到老鼠，牠們也一樣。	config.js:146
+牛奶打翻了	config.js:146
+地板很滑，煞不住腳。機器聲大，老鼠比較聽不到槍聲。	config.js:146
+起司剛出爐	config.js:146
+趕貨日	config.js:146
+送貨員都踩滑板，騙牠們去撞牆。	config.js:146
+今天出貨	config.js:146
+鼠老大來巡視	config.js:146
+起司大廚和鼠老大都在，也有兩個保險箱。	config.js:146
+打倒起司大廚或鼠老大	config.js:147
+老鼠大飯店	config.js:149
+飯店	config.js:149
+半夜都在睡，別吵醒牠們。	config.js:149
+安靜的晚上	config.js:150
+大家都睡了，只有警衛在巡邏。	config.js:150
+飯店停電	config.js:150
+浴場的熱氣	config.js:150
+整間都是熱氣，走近才看得到老鼠，牠們也一樣。	config.js:150
+剛打過蠟	config.js:150
+地板很滑，煞不住腳。外面在下雨，老鼠比較聽不到槍聲。	config.js:150
+起司宵夜	config.js:150
+滑板社住宿	config.js:150
+警衛都踩滑板，騙牠們去撞牆。	config.js:150
+新客人入住	config.js:150
+鼠老大來度假	config.js:150
+打呼大王和鼠老大都在，也有兩個保險箱。	config.js:150
+打倒打呼大王或鼠老大	config.js:151
+只留一個紙箱	config.js:157
+只有離你比較遠的那個能撤離	config.js:157
+飛撲不變慢	config.js:158
+飛起來還是打不到你，但時間照跑	config.js:158
+換彈要準	config.js:159
+沒按中亮格，只裝半匣	config.js:159
+順風耳	config.js:160
+老鼠聽得更遠，也看得更遠	config.js:160
+罐頭打不開	config.js:161
+每踩兩次老鼠才回一條命	config.js:161
+沒時間了	config.js:162
+老鼠大隊提早很多，一批接一批	config.js:162
+臨別禮物	config.js:163
+老鼠倒下會丟出一顆起司炸彈	config.js:163
+安全帽	config.js:164
+每隻老鼠的帽子先擋三發，用踩的就沒差	config.js:164
+餓著肚子	config.js:165
+一開始就只有一半的命	config.js:165
+墨鏡	config.js:168
+正面的子彈全彈回來。繞到背後，或踩牠	config.js:168
+大吉和小吉	config.js:169
+雙球毛帽	config.js:169
+倒了一隻，5 秒後會爬起來。要一起放倒	config.js:169
+小幽靈帽	config.js:170
+看不見，只留腳印。開槍前才現身	config.js:170
+工地帽	config.js:171
+子彈打不動。騙牠撞牆，翻車再打	config.js:171
+月亮睡帽	config.js:172
+開槍會吵醒牠，醒了就跑。悄悄踩牠三下	config.js:172
+小紙箱帽	config.js:173
+盯著牠就不動。轉身背對牠，牠才會探頭	config.js:173
+鼠王的皇冠	config.js:174
+會分身，快輸了就變成一顆大起司	config.js:174
+小米	config.js:179
+看到什麼都想咬	config.js:179
+芝麻	config.js:180
+晚上不睡覺	config.js:180
+泡芙	config.js:181
+最怕洗澡	config.js:181
+布丁	config.js:182
+走路會抖	config.js:182
+起司條	config.js:183
+身上有起司味	config.js:183
+煤球	config.js:184
+從鍋爐裡撿到的	config.js:184
+果凍	config.js:185
+軟到抱不住	config.js:185
+胡椒	config.js:186
+一直打噴嚏	config.js:186
+棉花	config.js:187
+把枕頭當媽媽	config.js:187
+襪子	config.js:188
+四隻腳都是白的	config.js:188
+月餅	config.js:189
+圓圓的，會滾	config.js:189
+小王子	config.js:190
+只吃剛開的罐頭	config.js:190
+每趟幫你多準備一個罐頭	config.js:192
+幫忙吹氣球，撤離少守 2 秒	config.js:192
+幫忙叫賣，東西多賣一成五	config.js:192
+全家到齊，送你全家福花圈	config.js:192
+魚背包	config.js:196
+多裝 2 樣，共 10 格	config.js:196
+再多 2 格，共 12 格	config.js:196
+再多 2 格，共 14 格	config.js:196
+貓床	config.js:197
+睡得飽，10 條命	config.js:197
+睡更飽，11 條命	config.js:197
+睡到翻肚，12 條命	config.js:197
+貓跳台	config.js:198
+飛撲恢復變快	config.js:198
+飛撲可以連用 3 次	config.js:198
+恢復更快，空中開槍更痛	config.js:198
+貓抓板	config.js:199
+踩老鼠更痛	config.js:199
+踩更痛，暈更久	config.js:199
+踩下去旁邊的老鼠一起暈	config.js:199
+工作台	config.js:200
+換彈的亮格變寬	config.js:200
+所有槍都痛 15%	config.js:200
+亮格更寬，子彈多帶一半	config.js:200
+罐頭櫃	config.js:201
+每趟多帶 1 個罐頭	config.js:201
+罐頭多補 1 條命	config.js:201
+再多帶 1 個罐頭	config.js:201
+藏寶盒	config.js:202
+被打昏也留住最貴的 1 樣	config.js:202
+被打昏留住最貴的 3 樣	config.js:202
+撿到的槍也留住一把，裝備少壞一半	config.js:202
+擴建貓窩	config.js:203
+房間變寬，多一張沙發，倉庫多 8 格	config.js:203
+房間變深，藍灰貓搬進來，倉庫再多 8 格	config.js:203
+蓋貓薄荷溫室，阿虎搬進來，倉庫再多 10 格	config.js:203
+望遠鏡	config.js:204
+出發前看得到撤離點	config.js:204
+看得到保險箱和老大	config.js:204
+可以自己選從哪裡進去	config.js:204
+射很快，每發比較小	denui.js:6
+靠近打最痛	denui.js:6
+子彈會彈牆	denui.js:6
+一直線全部穿過	denui.js:6
+很痛，老鼠聽不到	denui.js:6
+炸一大片，買不到	denui.js:6
+罐頭	denui.js:7
+吃了補 {0} 條命	denui.js:7
+金罐頭	denui.js:7
+吃了命全部補滿	denui.js:7
+貓砂煙霧	denui.js:7
+老鼠看不到，狗聞不到	denui.js:7
+紙箱盔甲	denui.js:7
+多 {0} 條命	denui.js:7
+二手衝鋒槍	denui.js:7
+灰叔便宜賣，有點舊	denui.js:7
+大漲 	denui.js:11
+這些我都收！	denui.js:13
+價錢每趟會變，漲的時候再賣也可以。	denui.js:13
+剩下的都是升級要用的。	denui.js:13
+要留著還是賣掉，你決定。	denui.js:13
+倉庫空空的。	denui.js:13
+帶東西回來，我就跟你買。	denui.js:13
+賣東西	denui.js:13
+一個 ${0}	denui.js:14
+升級要用 {0} 個	denui.js:14
+賣 1 個	denui.js:14
+用不到的全部賣掉，拿 ${0}	denui.js:14
+確定全賣，拿 ${0}？	denui.js:14
+已經有了	denui.js:15
+<i class="has">有了</i>	denui.js:15
+還沒進貨	denui.js:15
+買？ ${0}	denui.js:15
+還差 $	denui.js:15
+灰叔出門了，我幫他顧店。	denui.js:16
+要出門？先看看傢伙。	denui.js:16
+買了就是你的，被打昏也不會不見，只會變舊。	denui.js:16
+買槍和盔甲	denui.js:16
+出門前帶點吃的。	denui.js:16
+沒用掉的會帶回來，下次還能用。	denui.js:16
+罐頭和煙霧	denui.js:16
+有 {0} 個	denui.js:16
+子彈 {0} / {1}	denui.js:19
+主武器	denui.js:19
+副武器	denui.js:19
+穿著	denui.js:19
+壞掉了，修好才能帶	denui.js:19
+放下	denui.js:19
+帶去	denui.js:19
+修 ${0}	denui.js:19
+很新	denui.js:19
+修？ ${0}	denui.js:19
+子彈滿了	denui.js:19
+子彈 ${0}	denui.js:19
+賣 ${0}	denui.js:19
+賣掉？ ${0}	denui.js:19
+這趟帶什麼	denui.js:20
+空的	denui.js:20
+盔甲	denui.js:20
+沒穿	denui.js:20
+背包	denui.js:20
+{0} 格	denui.js:20
+有 {0} 個，最多帶 {1}	denui.js:20
+{0}少帶一個	denui.js:20
+{0}多帶一個	denui.js:20
+罐頭手槍永遠帶著，子彈用不完。	denui.js:20
+槍和盔甲	denui.js:20
+活著回來磨損 {0}%，被打昏磨損 {1}%。磨到 0 就要修好才能帶。	denui.js:20
+還沒有別的槍。去買一把，或在外面撿到再帶回來。	denui.js:20
+倉庫	denui.js:21
+{0} / {1} 格	denui.js:21
+<u>升級要用</u>	denui.js:21
+<p class="nt2">空的。帶回來的東西會放在這裡。</p>	denui.js:21
+{0}放不下的時候，會先賣掉最便宜的。	denui.js:21
+全部值 ${0}。	denui.js:21
+戰績	denui.js:22
+成功撤離	denui.js:22
+{0} 次	denui.js:22
+最好的一趟	denui.js:22
+完成委託	denui.js:22
+{0} 個	denui.js:22
+鬧到天亮最好	denui.js:22
+{0} 波	denui.js:22
+賣東西賺到	denui.js:22
+花掉	denui.js:22
+成就	denui.js:22
+完成	denui.js:22
+圖鑑	denui.js:22
+還沒帶回來	denui.js:22
+、	denui.js:27
+只有罐頭手槍	denui.js:27
+<u>有槍壞了，去倉庫修</u>	denui.js:27
+換裝備	denui.js:27
+去買賣	denui.js:27
+出生巷	dock.js:8
+大馬路	dock.js:8
+攤位區	dock.js:8
+貨櫃場	dock.js:9
+鼠幫倉庫	dock.js:9
+下水道	dock.js:9
+從碼頭上岸	dock.js:41
+從南邊的水溝鑽出來	dock.js:41
+從巷子的水溝鑽出來	dock.js:41
+貨櫃場最裡面	dock.js:43
+貨櫃場東門	dock.js:43
+燈塔邊	dock.js:43
+倉庫後門	dock.js:43
+倉庫辦公室	dock.js:43
+北邊貨櫃縫	dock.js:43
+南邊貨櫃縫	dock.js:43
+大馬路底	dock.js:43
+倉庫東邊	dock.js:43
+倉庫的保險庫	dock.js:52
+貨櫃場北邊	dock.js:52
+貨櫃場南邊	dock.js:52
+碼頭	dockart.js:31
+小心狙擊鼠	dockart.js:31
+撤離	dockart.js:68
+熟成中	factory.js:22
+很燙	factory.js:22
+出貨	factory.js:22
+熟成庫 不准偷吃	factory.js:51
+廚房 貓不准進	factory.js:51
+鍋爐房 很燙	factory.js:51
+包裝線	factory.js:51
+灰叔軍火	home.js:40
+出發	home.js:40
+小花的藥箱	home.js:40
+出發門	home.js:56
+灰叔和阿倉：買賣	home.js:56
+倉庫和配裝	home.js:56
+小花：罐頭和煙霧	home.js:56
+升級工坊	home.js:56
+通緝單	home.js:56
+小貓	home.js:56
+戰績牆	home.js:56
+這裡比較大，我要睡這邊。	home.js:76
+擴建得不錯嘛。	home.js:76
+我負責看家，你去忙。	home.js:76
+木天蓼長得真好……嘿嘿……	home.js:76
+我叫阿虎。力氣很大，膽子很小。	home.js:76
+溫室好暖和。	home.js:76
+請小聲	hotel.js:28
+宴會廳	hotel.js:63
+餐廳	hotel.js:63
+大浴場	hotel.js:63
+洗衣房	hotel.js:63
+總統套房 別吵	hotel.js:63
+鮪魚像	m1ui.js:20
+鼠頭招牌	m1ui.js:20
+起重機	m1ui.js:20
+燈塔	m1ui.js:20
+危險 {0}	m1ui.js:26
+喵	m1ui.js:29
+{0}（開了）	m1ui.js:30
+{0} 後開	m1ui.js:30
+{0}（{1} 後開）	m1ui.js:30
+{0} 公斤{1}	m1ui.js:38
+，慢 {0}%	m1ui.js:38
+整理	m1ui.js:38
+下水道裡沒有腥味	m1ui.js:38
+魚腥味 {0} 公尺	m1ui.js:38
+安全	m1ui.js:39
+？	m1ui.js:41
+腥	m1ui.js:41
+換成{0}{1}	m1ui.js:42
+放下{0}，之後可以回來撿	m1ui.js:42
+撿起{0}{1}	m1ui.js:42
+${0}，{1} 格{2}	m1ui.js:42
+，有腥味	m1ui.js:42
+換	m1ui.js:42
+拿	m1ui.js:42
+，換掉{0} ${1}	m1ui.js:42
+和	m1ui.js:42
+{0}，背包滿了，沒有比身上的值錢	m1ui.js:42
+！	m1ui.js:48
+聞	m1ui.js:48
+{0} 公尺	m1ui.js:49
+背包 {0} / {1} 格	m1ui.js:53
+一共 ${0}，{1} 公斤{2}。{3}	m1ui.js:53
+（太重了，跑慢 {0}%）	m1ui.js:53
+魚貨 ${0}，狗在 {1} 公尺內聞得到。	m1ui.js:53
+身上沒有魚，狗聞不到你。	m1ui.js:53
+{0} 格，{1} 公斤{2}	m1ui.js:53
+丟掉	m1ui.js:53
+<p>還是空的，去翻箱子吧。</p>	m1ui.js:53
+有貓！	main.js:57
+在那邊！	main.js:57
+貓來了！	main.js:57
+誰在開槍？	main.js:57
+什麼聲音？	main.js:57
+好痛！	main.js:57
+我的尾巴！	main.js:57
+吱！	main.js:57
+換子彈！	main.js:57
+子彈咧？	main.js:57
+等我裝一下！	main.js:57
+我的箱子！	main.js:57
+哇啊！	main.js:57
+好險！	main.js:57
+打不到～	main.js:57
+吱吱吱！	main.js:57
+跑去哪了？	main.js:57
+看錯了嗎…	main.js:57
+吃我的起司！	main.js:57
+臭死你！	main.js:57
+看我的！	main.js:57
+讓開讓開！	main.js:57
+誰吵我睡覺！	main.js:57
+魚都是我的！	main.js:57
+黏住你！	main.js:57
+別想跑！	main.js:57
+今天加菜，貓肉丸！	main.js:57
+誰弄髒我的廚房！	main.js:57
+呼…呼…	main.js:57
+我的腰…	main.js:57
+我好帥！	main.js:57
+照照你自己！	main.js:57
+讓開！	main.js:57
+叭叭！	main.js:57
+我的車！	main.js:57
+猜猜哪個是我？	main.js:57
+你惹到我了！	main.js:57
+誰…吵我…	main.js:57
+枕頭給我還來！	main.js:57
+嘿嘿嘿！	main.js:57
+沒看到我吧！	main.js:57
+好暈…	main.js:57
+停…停不下來…	main.js:57
+燙燙燙燙！	main.js:57
+槍過熱了！	main.js:57
+按「丟魚」	main.js:62
+按 G 丟一條魚	main.js:62
+{0}！	main.js:65
+發財了喵！	main.js:65
+換到{0}	main.js:66
+舊槍放在地上，想換回來再走過去就好	main.js:66
+接住！	main.js:67
+身上沒有魚	main.js:67
+附近有 {0} 隻	main.js:67
+附近沒有老鼠	main.js:67
+貓頭是敵人的位置，星星指著值錢的箱子	main.js:67
+在旁邊等	main.js:68
+躲進去！	main.js:68
+在煙霧裡老鼠看不到你，出來之後狗還會有幾秒聞不到	main.js:68
+起司煙霧！	main.js:68
+起司煙霧裡面看不到人，老鼠也看不到你	main.js:68
+聞聞	main.js:69
+巡邏犬聞到魚腥味了。{0}，牠會停下來吃	main.js:69
+汪汪！	main.js:69
+{0}被叼走了！	main.js:69
+狗只搶魚，不咬人。身上沒有魚牠就不理你	main.js:69
+好吃！	main.js:69
+吃飽了	main.js:69
+咦？	main.js:69
+下水道裡聞不到魚腥味，是安靜的捷徑	main.js:70
+{0}：很危險，也最值錢	main.js:70
+{0}可以撤離了	main.js:70
+嗯？	main.js:71
+吱——	main.js:71
+鬆掉的木板會叫，繞過去或飛撲跳過去	main.js:71
+老大在打呼，這時候開槍沒人聽到	main.js:72
+全部醒來了！	main.js:72
+鬧鐘鼠要吵醒大家，快打倒牠	main.js:72
+躲在紙箱裡別動，老鼠看不到你	main.js:73
+找到{0}了！	main.js:73
+{0}趴在你背上，活著帶牠回家	main.js:73
+吵醒了！	main.js:74
+等牠跑累，又會睡著	main.js:74
+又睡著了	main.js:74
+再踩 {0} 下	main.js:74
+探頭了，快打！	main.js:74
+睡著了，快打！	main.js:75
+彈回來了！	main.js:76
+正面會反彈，繞到背後或飛撲踩牠	main.js:76
+快打另一隻！	main.js:76
+又站起來了！	main.js:76
+帽子飛了！	main.js:77
+分身術！	main.js:77
+變成起司球了！	main.js:77
+戴金色皇冠的才是真的	main.js:77
+躲開牠滾過來，等牠暈了再打	main.js:77
+地上的孔會噴蒸氣，嘶聲響、變紅就閃開	main.js:78
+黏住了！	main.js:78
+被黏住了，按「飛撲」就掙脫	main.js:78
+被黏住了，按空白鍵飛撲就掙脫	main.js:78
+啵！	main.js:78
+大起司滾過來了，飛撲跳過去	main.js:79
+咚！	main.js:82
+灰叔落地會震暈旁邊的老鼠，箱子也壓得爛	main.js:82
+小黑被打到也會留下替身，趁老鼠打錯快跑	main.js:83
+老鼠在打紙板小黑，趁現在繞到旁邊開槍	main.js:83
+偷襲！	main.js:84
+看準了！	main.js:86
+別咬我！	main.js:87
+晚安！	main.js:87
+ㄉㄨㄞ！	main.js:87
+第 {0} 波	main.js:89
+老鼠急了，現在挨一下掉 2 條命	main.js:89
+金老鼠會逃走，快追	main.js:89
+金老鼠跑掉了	main.js:90
+天亮了！	main.js:91
+過關！	main.js:91
+${0}，回一口氣	main.js:91
+好癢！	main.js:93
+噗——	main.js:94
+帥！	main.js:94
+喵啊啊啊！	main.js:94
+炸毛！	main.js:95
+全倒！	main.js:95
+撞倒 {0} 隻！	main.js:95
+空中擊倒！	main.js:97
+連續 2 隻！	main.js:97
+連續 3 隻！	main.js:97
+連續 4 隻！	main.js:97
+停不下來！	main.js:97
+太鹹了，負評。	main.js:97
+晚安，祝你好夢。	main.js:97
+老大，你該減肥了。	main.js:97
+我投降！別抓我！	main.js:97
+嚇跑了！	main.js:97
+鍋蓋歪了！	main.js:99
+紅線亮著就快躲到牆後面，靠近牠會跑掉	main.js:101
+砲台會來回看，從上面踩下去就當機	main.js:101
+來人啊！	main.js:101
+白圈是要落地的地方，變紅就快炸了	main.js:101
+抓！	main.js:102
+踩！	main.js:102
+漂亮！更痛！	main.js:103
+卡住了…	main.js:103
+反彈命中！	main.js:104
+撞牆！	main.js:104
+起司碎了！	main.js:105
+抓到了！活著帶回去	main.js:108
+帽子到手，快去紙箱撤離	main.js:108
+子彈 +{0}	main.js:108
+罐頭 +1	main.js:108
+背包滿了	main.js:108
+命 +1	main.js:108
+命全滿！	main.js:108
+命回來了	main.js:108
+老鼠大隊回來了，快撤離！	main.js:109
+全醒了	main.js:115
+打呼中，可以開槍	main.js:115
+吵醒度	main.js:115
+剩 {0} 條命	main.js:115
+免	main.js:115
+掉了 {0}	main.js:118
+吵醒了	main.js:118
+還在睡	main.js:118
+委託：{0}　{1}	main.js:119
+委託達成，活著回去領錢！	main.js:119
+左手拇指移動	main.js:123
+{0} 移動，滑鼠瞄準	main.js:123
+右手拇指往目標推，就會瞄準開槍	main.js:124
+按住左鍵開槍，打打看木箱上的罐頭	main.js:124
+按「換彈」，指針到亮格再按一次，子彈更痛	main.js:125
+按 R 換子彈，指針到亮格再按一次，子彈更痛	main.js:125
+按「飛撲」，可以跳過矮箱子	main.js:126
+按空白鍵飛撲，可以跳過矮箱子	main.js:126
+撿到新槍了，按「換槍」換著用	main.js:127
+撿到新槍了，按 1、2 或 Q 換槍	main.js:127
+走到箱子旁邊，會自己翻東西	main.js:128
+格子顏色越稀有越值錢：白、藍、紫、金	main.js:129
+被打昏的話，背包和撿來的槍會不見，只拿得到一點安慰金	main.js:130
+按「鬍鬚」，看附近有誰、哪裡有好東西	main.js:131
+按 C 用鬍鬚感應，看附近有誰、哪裡有好東西	main.js:131
+老鼠躲在箱子後面，就飛撲過去踩牠。半空中牠打不到你	main.js:132
+跟著綠色箭頭找撤離點，在綠圈裡站 8 秒就能回家	main.js:133
+指針到亮格時，再按一次「換彈」	main.js:135
+指針到亮格時，再按一次 R	main.js:135
+滑板鼠要衝了，閃開讓牠撞牆	main.js:135
+鍋蓋擋子彈，飛撲踩牠，或繞到背後	main.js:135
+快沒命了，按「吃罐頭」	main.js:135
+快沒命了，按 F 吃罐頭	main.js:135
+第 {0} 波　剩 {1} 隻	main.js:135
+背包滿了，換更值錢的，或去撤離	main.js:135
+背包滿了，去紙箱撤離	main.js:135
+大家在睡覺，小聲一點	main.js:135
+老鼠越來越多，快撤離	main.js:135
+老鼠大隊快回來了	main.js:135
+搜東西，然後到紙箱撤離	main.js:135
+{0} 命	main.js:145
+擋住	main.js:145
+翻{0}	main.js:150
+蓋子轉開中，守住！	main.js:151
+氣球充氣中，守住！	main.js:151
+安全 {0} 秒	main.js:152
+沒人看到你	main.js:153
+鼠	main.js:161
+抓	main.js:163
+帽子	main.js:163
+開籠子	main.js:165
+沒子彈	main.js:167
+進度沒有存到	main.js:192
+${0}，撤離 {1} 次	main.js:192
+這個瀏覽器現在存不了進度，關掉就會不見。	main.js:192
+再試一次	main.js:192
+讀不到以前的存檔，現在是從頭開始的樣子。先不要急著玩。	main.js:192
+找到以前的存檔了（{0}）。現在這份是 {1}。要用哪一份？	main.js:192
+用以前的	main.js:192
+用現在的	main.js:192
+存檔有點壞掉，已經用備份接回來了。	main.js:192
+知道了	main.js:192
+存檔壞掉讀不回來，只能從頭開始。壞掉的那份還留著，沒有刪。	main.js:192
+上一趟走到一半就離開了，買裝備的 ${0} 退還給你。	main.js:192
+進度存好了。	main.js:192
+左手移動，右手往目標推就開槍。	main.js:197
+<kbd>{0}</kbd> 移動　<kbd>滑鼠</kbd> 瞄準、按住開槍<br><kbd>空白鍵</kbd> 飛撲　<kbd>R</kbd> 換子彈　<kbd>F</kbd> 吃罐頭　<kbd>T</kbd> 丟煙霧　<kbd>1</kbd><kbd>2</kbd> 換槍	main.js:197
+<br>按「整理」可以丟東西，點小地圖看整張地圖。	main.js:197
+<br><kbd>E</kbd> 拿或換　<kbd>C</kbd> 鬍鬚感應　<kbd>G</kbd> 丟魚　<kbd>B</kbd> 背包　<kbd>M</kbd> 地圖	main.js:197
+報酬 ${0}	main.js:207
+{0}：{1}	main.js:207
+取消鎖住	main.js:207
+鎖住	main.js:207
+鎖住了	main.js:207
+撤離成功 {0} 次就能去，還差 {1} 次	main.js:208
+<em>有小貓在哭</em>	main.js:208
+這趟{0}{1}。	main.js:209
+，要找哪個紙箱撤離，進去才知道	main.js:209
+撤離點：{0}	main.js:209
+保險箱：{0}，{1}守著	main.js:209
+搜打撤	main.js:211
+搜東西，活著回家	main.js:211
+鬧到天亮	main.js:211
+最好 {0} 波	main.js:211
+看你能撐幾波	main.js:211
+<em>新玩法</em>	main.js:211
+開始鬧	main.js:211
+老鼠從地洞鑽出來，一波比一波多。	main.js:211
+每過一波，三個怪招挑一個，可以一直疊。	main.js:211
+撐過 {0} 波天就亮了。隨時可以帶錢回家，被打昏只剩一半。	main.js:211
+看過的怪招	main.js:211
+還沒看過	main.js:211
+第 {0} 級，最高 3 級	main.js:214
+都升滿了	main.js:214
+要 {0}	main.js:214
+{0}滿級	main.js:214
+升級{0}，${1}	main.js:214
+滿級	main.js:214
+升？ ${0}	main.js:214
+點地板走過去，點貓或攤位就會打開	main.js:218
+<kbd>{0}</kbd> 走路　<kbd>E</kbd> 打開　也可以直接點	main.js:218
+我也想出門！	main.js:222
+魚乾還有嗎？	main.js:222
+噓……我在練習躡手躡腳。	main.js:222
+紙板替身是我自己剪的。	main.js:222
+受傷了就來找我，罐頭管夠。	main.js:222
+都拿來，我秤一秤！	main.js:222
+咕咕！委託都貼在板子上了。	main.js:222
+咕，鎖住的委託我會幫你留著。	main.js:222
+換{0}出門！	main.js:223
+喵。	main.js:223
+換{0}出門	main.js:225
+打招呼	main.js:225
+去抓{0}	main.js:227
+辣度 {0}，錢 ×{1}	main.js:227
+，	main.js:227
+，{0}	main.js:229
+或	main.js:229
+，加 {0} 條辣以上	main.js:229
+，隨時都在	main.js:229
+{0} 隻	main.js:230
+點一隻，下次出門就帶牠去{0}。一起出門牠會長大。	main.js:230
+，一次可以帶兩隻	main.js:230
+老鼠幫把牠們關在籠子裡。找到牠，背著牠活著撤離，牠就會住進貓窩。	main.js:230
+養大 {0} 隻	main.js:230
+一次可以帶兩隻出門	main.js:230
+養大 12 隻	main.js:230
+送你小貓帽{0}	main.js:230
+，現在 {0} 隻	main.js:230
+{0}。{1}。	main.js:230
+現在{0}，下一階段{1}	main.js:230
+聽得到牠	main.js:230
+還沒找到	main.js:230
+{0}一起去	main.js:231
+帶一隻小貓去	main.js:231
+每隻都有自己的絕活	main.js:231
+挑	main.js:231
+撤離成功 {0} 次就開放，現在 {1} 次。這裡有七個通緝要犯，還可以自己把遊戲調難，賺更多。	main.js:234
+先抓市場和<br>工廠那四個	main.js:235
+抓過了<br>	main.js:235
+再加 {0} 條辣	main.js:235
+還沒加	main.js:236
+{0}不戴	main.js:237
+還沒拿到	main.js:237
+公雞帽	main.js:237
+全家福花圈	main.js:237
+小貓帽	main.js:237
+歡迎回家。帶回來的東西都放進倉庫了，賣掉才會變成錢。	main.js:243
+貓窩可以走來走去。趕時間的話，按這裡一樣可以做每件事。	main.js:243
+阿倉收東西，灰叔賣槍。花錢的按鈕要按兩下才算數。	main.js:243
+在這裡挑這趟要帶的槍和罐頭。被打昏時裝備會變舊，不會不見。	main.js:243
+這裡選玩法。搜打撤是搜東西再活著回家，鬧到天亮是看能撐幾波。	main.js:243
+這裡換貓，每隻打法不一樣。	main.js:243
+這裡選地圖。撤離次數夠了就會多開一張。	main.js:243
+出門前先看今天的狀況，還有從哪裡進去。	main.js:243
+委託挑一個，做到又活著回來才領得到錢。想留著的先鎖住。	main.js:243
+每趟可以挑一個加成。	main.js:243
+這趟會帶的裝備。要換或要買，按旁邊的按鈕。	main.js:243
+救回來的小貓可以跟你出門。	main.js:243
+賺到的錢在這裡升級貓窩，買了就一直有效，房間也會變。	main.js:243
+想要更難、賺更多，來這裡抓通緝要犯和加辣。	main.js:243
+找到的小貓都在這裡。	main.js:243
+準備好就按這裡出門。隨時按暫停，都能看畫面上的圖案是什麼意思。	main.js:243
+下一個（還有 {0} 個）	main.js:244
+這趟一共	main.js:250
+新地圖「{0}」	main.js:251
+走失的小貓	main.js:251
+挑戰：通緝要犯和加辣	main.js:251
+灰叔進貨「{0}」	main.js:251
+再撤離 {0} 次，就有{1}	main.js:251
+錢夠了，可以升級「{0}」	main.js:251
+「{0}」{1}	main.js:251
+再存 ${0}，就能升級「{1}」	main.js:251
+下一個解鎖	main.js:251
+身上還有 {0} 個罐頭沒吃，命少的時候記得{1}。	main.js:252
+按「吃罐頭」	main.js:252
+按 F	main.js:252
+最後一下是{0}。	main.js:252
+{0}。{1}	main.js:252
+開 {0} 槍打中 {1} 槍，命中率 {2}%	main.js:253
+沒有開槍	main.js:253
+賣了 ${0}。現在有 ${1}。	main.js:255
+現在有 ${0}。倉庫裡有可以賣的東西。	main.js:255
+撤離成功！	main.js:256
+被打昏了…	main.js:256
+花了 {0}。東西放進倉庫了，賣掉才會變成錢。	main.js:256
+{0}{1}。現在有 ${2}。	main.js:256
+背包裡 ${0} 的東西被老鼠撿走了{1}	main.js:256
+一些	main.js:256
+還好身上沒什麼值錢的	main.js:256
+，撿來的{0}也沒了	main.js:256
+帶回倉庫的東西	main.js:256
+帶出來的東西（掉光了）	main.js:256
+{0}加發	main.js:256
+加辣	main.js:256
+沒吵醒大家	main.js:256
+委託：{0}{1}	main.js:256
+（沒完成）	main.js:256
+賞金：{0}	main.js:256
+藏寶盒留住{0}	main.js:256
+安慰金	main.js:256
+{0}收進倉庫了。	main.js:256
+{0}{1}。	main.js:256
+帶去的裝備沒有不見，只是變舊了：	main.js:256
+剩 {0}%	main.js:256
+壞了，要修	main.js:256
+倉庫放不下，先幫你賣掉最便宜的 {0} 樣，拿到 ${1}。	main.js:256
+抓到{0}，賞金 ${1}。{2}	main.js:257
+送你{0}，已經戴上了。	main.js:257
+{0}的帽子掉在路上了，下次再去抓。	main.js:257
+這次沒抓到{0}。	main.js:257
+{0}回家了！{1}{2}{3}	main.js:257
+十二隻小貓全部到齊，送你全家福花圈。	main.js:257
+還有 {0} 隻在外面。	main.js:257
+小貓們說要{0}。	main.js:257
+下次出門，{0}會跟著你。	main.js:257
+{0}又被抓回去了，下次再來救牠。	main.js:257
+趕跑 {0} 隻老鼠，空中擊倒 {1} 隻，踩了 {2} 下，{3}。{4}{5}{6}	main.js:257
+身上最多帶到 ${0}。	main.js:257
+最好的一趟 ${0}。	main.js:257
+還沒有成功撤離過。	main.js:257
+{0}最辣過關：{1} 條。	main.js:257
+長大進度 {0}，滿 {1}	main.js:261
+{0}這趟太短，還沒長大	main.js:262
+{0}{1}！{2}。	main.js:262
+{0}長大了一點，再 {1} 趟就{2}	main.js:262
+<p class="gw"><span>養大 3 隻了，以後可以一次帶兩隻小貓。</span></p>	main.js:262
+十二隻全部養大了，送你小貓帽，已經戴上了。	main.js:262
+這趟的撤離點：{0}{1}{2}	main.js:263
+（{0} 開）	main.js:263
+要抓的是{0}，跟著紫色箭頭走	main.js:263
+<br>有小貓在哭，跟著「喵」走	main.js:263
+老鼠追過來了，換這裡鬧	main.js:266
+老鼠會從地洞鑽出來	main.js:266
+再挑一把槍	main.js:269
+今晚帶哪把槍？	main.js:269
+過了第 {0} 波，挑一個怪招	main.js:269
+子彈用不完，換彈還是要按。	main.js:269
+你鬧了一整晚。可以帶錢回家，也可以挑個怪招繼續鬧，老鼠會越來越兇。	main.js:269
+第 {0} 級	main.js:270
+<em>第一次看到</em>	main.js:270
+配「{0}」：{1}	main.js:270
+帶著 ${0} 回家	main.js:271
+靠近打最痛，一次九顆	main.js:272
+子彈會彈牆，自己找老鼠	main.js:272
+一直線全部穿過去	main.js:272
+一發很痛，射得慢	main.js:272
+換個地方繼續鬧！	main.js:273
+鬧到天亮了！	main.js:275
+撐過 {0} 波！	main.js:275
+{0}。{1}現在有 ${2}。	main.js:275
+帶 ${0} 回家	main.js:275
+被打昏了，只剩一半的錢，${0}	main.js:275
+新紀錄！	main.js:275
+最好的一晚是 {0} 波。	main.js:275
+這一晚賺的	main.js:275
+被打昏，掉了一半	main.js:275
+第一次鬧到天亮，送你公雞帽，已經戴上了。	main.js:275
+{0} 級	main.js:275
+趕跑 {0} 隻老鼠，踩了 {1} 下，鬧了 {2}。看過的怪招 {3} / {4} 種。	main.js:275
+大	main.js:278
+小	main.js:278
+關	main.js:278
+音樂：{0}	main.js:278
+音效：{0}	main.js:278
+{0}。	main.js:282
+弱點：{0}。	main.js:282
+沒有紀錄	main.js:284
+撤離 {0} 次	main.js:284
+從馬路的水溝鑽出來	map.js:30
+從北邊的水溝鑽出來	map.js:31
+北門	map.js:32
+冰庫外	map.js:32
+倉庫後面	map.js:32
+漁網邊	map.js:32
+冰庫	map.js:36
+從卸貨門溜進去	map.js:82
+從通風口爬進去	map.js:82
+從天窗跳下去	map.js:82
+卸貨區	map.js:83
+大廳	map.js:83
+熟成庫外	map.js:83
+廚房後門	map.js:83
+鍋爐房	map.js:83
+熟成庫	map.js:83
+廚房	map.js:85
+從洗衣籃裡鑽出來	map.js:130
+從大門溜進去	map.js:130
+從宴會廳的窗戶爬進去	map.js:130
+西邊走廊	map.js:131
+東邊走廊	map.js:131
+大門口	map.js:131
+總統套房	map.js:131
+三號客房	map.js:131
+一號客房	map.js:131
+什麼老鼠都有	night.js:18
+滑板隊	night.js:19
+鍋蓋樂隊	night.js:20
+起司大戰	night.js:21
+一群小不點	night.js:22
+胖胖鼠	night.js:23
+連發幫	night.js:24
+黏膠幫	night.js:25
+停電了	night.js:26
+鬧鐘隊	night.js:27
+金老鼠路過	night.js:28
+通緝要犯來湊熱鬧	night.js:29
+掉毛子彈	night.js:32
+打中老鼠會炸出 2 顆小毛球	night.js:32
+炸出 3 顆	night.js:32
+炸出 4 顆	night.js:32
+毛線子彈	night.js:33
+子彈撞牆會彈 1 次，自己找老鼠	night.js:33
+彈 2 次，越彈越痛	night.js:33
+彈 3 次	night.js:33
+烤魚串	night.js:34
+子彈穿過 1 隻老鼠	night.js:34
+穿過 2 隻	night.js:34
+穿過 4 隻	night.js:34
+跳蚤	night.js:35
+打中就長跳蚤，倒下後跳到下一隻	night.js:35
+跳蚤咬得更痛	night.js:35
+一次跳到兩隻身上	night.js:35
+壓軸鮪魚	night.js:36
+每匣最後一發變成鮪魚砲	night.js:36
+鮪魚更大條	night.js:36
+鮪魚超大條	night.js:36
+尾巴也有槍	night.js:37
+開槍時往後也射一發	night.js:37
+前後左右都射	night.js:37
+鬥雞眼	night.js:38
+每次多射 1 顆歪的	night.js:38
+多射 2 顆	night.js:38
+多射 3 顆	night.js:38
+吃太飽	night.js:39
+變胖：多 2 條命，踩得更痛，跑慢一點	night.js:39
+更胖，再多 2 條命	night.js:39
+胖成一顆球，再多 2 條命	night.js:39
+肚子著地	night.js:40
+飛撲落地會震倒旁邊的老鼠	night.js:40
+震得更遠更痛	night.js:40
+整條街都在晃	night.js:40
+臭臭飛撲	night.js:41
+飛撲會留下一團臭氣	night.js:41
+更臭	night.js:41
+臭到流眼淚	night.js:41
+吐毛球	night.js:42
+落地會吐一顆毛球，老鼠踩到就炸	night.js:42
+毛球更大顆	night.js:42
+毛球超大顆	night.js:42
+彈簧腿	night.js:43
+飛撲可以多用 1 次，恢復快一點	night.js:43
+再多 1 次，恢復更快	night.js:43
+飛天貓	night.js:44
+在空中待更久，空中開槍更痛	night.js:44
+待更久，痛更多	night.js:44
+小貓來幫忙	night.js:45
+一隻小貓跟著你丟毛線球	night.js:45
+兩隻小貓	night.js:45
+三隻小貓	night.js:45
+鹹魚護身	night.js:46
+2 條鹹魚繞著你轉，打老鼠巴掌	night.js:46
+3 條鹹魚	night.js:46
+5 條鹹魚	night.js:46
+炸毛	night.js:47
+挨打時往四面八方射出尖毛	night.js:47
+射更多根	night.js:47
+全身的毛都射出去	night.js:47
+帥氣換彈	night.js:48
+換彈按中亮格，旁邊的老鼠會嚇暈	night.js:48
+範圍更大，還一次飛撲，下一匣更痛	night.js:48
+大聲喵	night.js:49
+每 8 秒自己大叫，嚇暈旁邊的老鼠	night.js:49
+每 6 秒叫一次	night.js:49
+每 4 秒叫一次	night.js:49
+老鼠保齡球	night.js:50
+倒下的老鼠會飛出去撞倒別隻	night.js:50
+撞得更痛	night.js:50
+全倒	night.js:50
+爆米花	night.js:51
+倒下的老鼠有三成會爆成爆米花	night.js:51
+六成會爆	night.js:51
+全部都會爆	night.js:51
+招財貓手	night.js:52
+錢多四成，更常掉罐頭	night.js:52
+錢再多四成，罐頭更多	night.js:52
+餓肚子	night.js:53
+少 3 條命，打什麼都痛四成五	night.js:53
+再少 2 條命，再痛三成五	night.js:53
+凌晨暴衝	night.js:54
+打倒老鼠後 2.5 秒跑更快、射更快	night.js:54
+衝得更兇	night.js:54
+停不下來	night.js:54
+冬天靜電	night.js:55
+每打中 5 下，電到旁邊 2 隻	night.js:55
+每 4 下，電 3 隻	night.js:55
+每 3 下，電 4 隻	night.js:55
+消夜	night.js:56
+馬上回 3 條命，以後每波多回 1 條	night.js:56
+再回 3 條，每波又多 1 條	night.js:56
+鹹魚也會傳跳蚤	night.js:58
+小貓丟的毛線球也會彈	night.js:58
+爆米花會點燃臭氣	night.js:58
+鮪魚砲會點燃臭氣	night.js:58
+越胖震得越遠	night.js:58
+保齡球撞到就爆	night.js:58
+大叫也會開始暴衝	night.js:58
+鼠王來了	night.js:82
+{0}來了	night.js:82
+先暖身	night.js:82
+小不點	pals.js:7
+變壯了	pals.js:7
+長大了	pals.js:7
+咬腳	pals.js:11
+咬！	pals.js:11
+你換彈時，牠衝去咬住最近的老鼠	pals.js:11
+咬住 1.2 秒	pals.js:11
+更常咬，咬更久	pals.js:11
+接著再咬一隻	pals.js:11
+夜眼	pals.js:12
+你站著不動時，牠看得到牆後的老鼠，下一槍更痛	pals.js:12
+下一槍痛 1.6 倍	pals.js:12
+更快看到，也看更遠	pals.js:12
+下一槍痛 2.2 倍	pals.js:12
+泡泡	pals.js:13
+啵啵啵！	pals.js:13
+你掉命時，牠把附近的老鼠包進泡泡	pals.js:13
+包住 2 隻	pals.js:13
+包住 3 隻，更常吹	pals.js:13
+包住 4 隻，包更久	pals.js:13
+布丁墊	pals.js:14
+飛撲落地留一塊布丁，站在上面再飛撲不用次數	pals.js:14
+布丁留 4 秒	pals.js:14
+更常放，留更久	pals.js:14
+從布丁跳起來，踩老鼠更痛	pals.js:14
+起司餌	pals.js:15
+起司！	pals.js:15
+你翻箱子或吃罐頭時，牠丟起司引開老鼠	pals.js:15
+引開 2.5 秒	pals.js:15
+更常丟，引更遠的	pals.js:15
+吃完會辣到噴火	pals.js:15
+吐火球	pals.js:16
+呼！	pals.js:16
+換彈按中亮格時，牠吐一顆小火球	pals.js:16
+炸一小圈	pals.js:16
+炸更痛	pals.js:16
+一次吐兩顆	pals.js:16
+果凍盾	pals.js:17
+噗咚！	pals.js:17
+你換彈、翻箱子、吃罐頭時，牠擋在前面接子彈	pals.js:17
+接 1 發	pals.js:17
+接 2 發	pals.js:17
+接 3 發	pals.js:17
+打噴嚏	pals.js:18
+哈啾！	pals.js:18
+你踩到老鼠時，牠把旁邊的老鼠和子彈都吹走	pals.js:18
+吹掉子彈，推開老鼠	pals.js:18
+更常打，吹更遠	pals.js:18
+子彈吹回去打老鼠	pals.js:18
+枕頭彈	pals.js:19
+停火一下，下一槍變成枕頭：沒聲音，打中就睡著	pals.js:19
+停 3 秒，睡 2 秒	pals.js:19
+停 2.2 秒就好	pals.js:19
+旁邊那隻也一起睡	pals.js:19
+跑腿	pals.js:20
+撿到了！	pals.js:20
+遠一點的東西，牠會跑去叼回來	pals.js:20
+8 公尺內都會去	pals.js:20
+跑更快更遠	pals.js:20
+老鼠倒下時多叼一樣	pals.js:20
+滾滾球	pals.js:21
+滾——	pals.js:21
+你飛撲時，牠跟著滾出去撞倒老鼠	pals.js:21
+滾 6 公尺	pals.js:21
+更常滾，撞更痛	pals.js:21
+滾出去還會滾回來	pals.js:21
+分你一口	pals.js:22
+本王賞你！	pals.js:22
+一起吃罐頭吃得快，吃完打得更快	pals.js:22
+打更快 5 秒	pals.js:22
+打更快 8 秒	pals.js:22
+每次出門多帶 1 個罐頭	pals.js:22
+沒有賣	store.js:25
+撤離成功 {0} 次就進貨，還差 {1} 次	store.js:25
+已經有槍了	store.js:25
+放滿了	store.js:25
+還差 ${0}	store.js:25
+還差{0} {1} 個	store.js:33
+第一次撤離	store.js:44
+撤離 10 次	store.js:44
+撤離 30 次	store.js:44
+一趟帶出 $1000	store.js:44
+完成 10 個委託	store.js:44
+倉庫買齊五把槍	store.js:44
+貓窩升級 10 次	store.js:44
+貓窩全部升滿	store.js:44
+救回 12 隻小貓	store.js:44
+抓到 7 個通緝要犯	store.js:44
+鬧到天亮撐過 12 波	store.js:44
+圖鑑收齊	store.js:44
+小心起司	world.js:21
+冰庫 老大在睡覺	world.js:61
+今日魚價 全部歸我	world.js:61
+貓咪搜打撤 試玩版	html
+飛撲	html
+換彈	html
+換槍	html
+吃罐頭	html
+鬍鬚	html
+丟魚	html
+煙霧	html
+貓咪	html
+老鼠幫佔了魚市場。衝進去，搜東西，跳進紙箱撤離。	html
+載入中	html
+先休息一下	html
+白圈：有東西要掉下來	html
+紅圈：馬上會打到，範圍就是這麼大	html
+紅線：老鼠正在瞄準或要衝過來	html
+綠圈和綠箭頭：撤離的紙箱，站 8 秒	html
+白、藍、紫、金：越後面越值錢	html
+問號快看到你了，驚嘆號發現你了	html
+地上的扇形是老鼠看得到的地方，黃色在懷疑，紅色在追你	html
+粉紅虛線圈是魚腥味，狗走進來就聞得到	html
+沒發現你	html
+巡邏犬，會追著魚跑，丟一條魚就停下來吃	html
+鬍鬚感應到值錢的箱子	html
+貓砂煙霧：躲進去老鼠看不到，狗聞不到	html
+●藍、◆紫、★金，跟顏色一樣意思	html
+畫面震動	html
+受傷紅邊	html
+繼續	html
+回標題	html
+收好	html
+走過的地方才看得清楚。綠色箭頭是撤離點，灰色的還沒開。	html
+關掉地圖	html
+第一次成功撤離！	html
+窗邊掛好你帶回來的第一條魚乾了，回貓窩看看。	html
+再鬧一晚	html
+回貓窩	html
+從頭再學一次	html
+阿橘的貓窩	html
+買賣	html
+升級	html
+挑戰	html
+委託，選一個	html
+鎖住的下一趟還會在	html
+出門加成，選一個	html
+帶什麼去	html
+通緝要犯	html
+抓到再撤離，送帽子	html
+挑幾條都可以	html
+重看教學	html
+下一個	html
+不用介紹了	html
+有東西沒載入	html
+重新載入	html
+這裡畫不出 3D	html
+這個遊戲要用 WebGL。請打開瀏覽器設定裡的硬體加速，或換一個瀏覽器再試。	html
+畫面中斷了	html
+顯示卡休息了一下，正在接回來。進度都有存。	html
+遊戲畫面	html
+剩下的命	html
+聲音	html
+暫停	html
+小地圖	html
+選一隻貓	html
+魚市場地圖	html
+收起選單，在貓窩裡走走	html
+怎麼玩	html
+誰去	html
+要去哪裡	html
+委託	html
+出門加成	html
+快捷選單	html
+貓窩介紹	html

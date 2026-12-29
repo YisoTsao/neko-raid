@@ -1,0 +1,4 @@
+import {open} from './lib.mjs'; process.env.QS='?lang=en'; const {g,errs,close}=await open({w:900,h:560,root:'/home/user/cat',walk:1});
+const d=await g.evaluate(()=>{const T=THREE,out=[];GAME.manual=true;const sh=(x,z,h)=>{const c=new T.PerspectiveCamera(50,900/560,.1,300);c.position.set(x,h,z+.1);c.lookAt(x,0,z);GAME.rd.setPixelRatio(1);GAME.rd.setSize(900,560,false);GAME.rd.render(GAME.scene,c);return GAME.rd.domElement.toDataURL('image/jpeg',.8);};
+GAME.save.outs=5;GAME.save.runs=9;for(const [m,x,z,h] of [['market',20.6,27,16],['market',12,50,16],['market',65,22,20],['factory',24,20,20],['hotel',24,14,20]]){GAME.opt={map:m};GAME.save.map=m;GAME.begin();GAME.step(1/60,true);out.push(sh(x,z,h));}return out;});
+import fs from 'fs'; d.forEach((q,i)=>fs.writeFileSync(`/tmp/gr${i}.jpg`,Buffer.from(q.split(',')[1],'base64'))); console.log(errs.filter(e=>!/deprecated|ReadPixels/.test(e))); await close();

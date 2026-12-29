@@ -1,0 +1,32 @@
+貓咪	Neko 
+倉庫	Gear
+倉庫#2	Storage
+戰績	Stats
+挑戰	Hunt
+換一隻	Change
+開	On
+關#2	Off
+{0}：{1}	{0}: {1}
+走失的小貓	Lost kittens
+新地圖「{0}」	New map: {0}
+挑戰：通緝要犯和加辣	Hunt: wanted rats and spicy rules
+灰叔進貨「{0}」	{0} at Uncle Ash's
+再撤離 {0} 次，就有{1}	{0|more escape|more escapes} to unlock: {1}
+<u>有槍壞了，去倉庫修</u>	<u>A gun is broken. Fix it in Gear</u>
+歡迎回家。帶回來的東西都放進倉庫了，賣掉才會變成錢。	Welcome home. What you brought back is in your storage. Sell it to get money.
+花了 {0}。東西放進倉庫了，賣掉才會變成錢。	Took {0}. Your loot is in your storage. Sell it to get money.
+現在有 ${0}。倉庫裡有可以賣的東西。	You have ${0}, and there are things to sell.
+{0}收進倉庫了。	{0} added to your storage.
+倉庫放不下，先幫你賣掉最便宜的 {0} 樣，拿到 ${1}。	Your storage was full, so the {0|cheapest item was|cheapest items were} sold for ${1}.
+賺到的錢在這裡升級貓窩，買了就一直有效，房間也會變。	Upgrade your home here. Upgrades last forever, and you'll see the room change.
+連續 2 隻！	2 in a row!
+成就「{0}」只差 {1}	Achievement "{0}": {1} to go
+下一趟：{0}，{1}	Next trip: {0}, {1}
+差一點	So close
+離最好的一趟只差 ${0}	Only ${0} short of your best trip
+委託「{0}」只差 {1}	Job "{0}": {1} to go
+ 這是最好的一趟！	 Your best trip yet!
+再撐 {0} 波就破紀錄	{0|more wave|more waves} for a new record
+鬍鬚	Sense
+按「鬍鬚」，看附近有誰、哪裡有好東西	Tap Sense to find who's nearby and where the good stuff is
+按 C 用鬍鬚感應，看附近有誰、哪裡有好東西	Press C to sense who's nearby and where the good stuff is

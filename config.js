@@ -1,6 +1,8 @@
 // 常調的數字都在這裡。改完存檔、重新整理就生效
 (() => {
 'use strict';
+// 沒有載入 i18n.js 的時候（例如只跑規則測試），中文照原樣出來
+if (!window._t) { window._t = (s, ...v) => typeof s === 'string' ? s.replace(/#\d$/, '') : s.reduce((a, q, i) => a + v[i - 1] + q); window._live = o => o; }
 window.CFG = {
   // ===== 主角：只改這一行就能換貓。0 灰叔、1 阿橘、2 小黑、3 小花、4 藍灰貓、5 阿虎（後三隻住在貓窩，還不能出門） =====
   HERO: 1,
@@ -139,12 +141,12 @@ window.CFG = {
 
   // ===== 地圖：need 撤離成功幾次才開放；days、jobs 只寫跟上面不一樣的字 =====
   maps: {
-    market:  { n: '老鼠魚市場', d: '很大一張，越裡面越危險，也越值錢。', need: 0, boss: 'boss', days: { rain: { d: '地上很滑，煞不住腳。雨聲大，老鼠比較聽不到槍聲，魚腥味也淡一半。' } } },
-    factory: { n: '起司工廠', d: '東西更貴，老鼠更兇。', need: 1, boss: 'chef', mix: { gun: 27, smg: 18, shield: 13, cheese: 12, skate: 10, glue: 20 }, late: 185, rich: .17,
+    market:  { n: '老鼠魚市場', s: '市場', d: '很大一張，越裡面越危險，也越值錢。', need: 0, boss: 'boss', days: { rain: { d: '地上很滑，煞不住腳。雨聲大，老鼠比較聽不到槍聲，魚腥味也淡一半。' } } },
+    factory: { n: '起司工廠', s: '工廠', d: '東西更貴，老鼠更兇。', need: 1, boss: 'chef', mix: { gun: 27, smg: 18, shield: 13, cheese: 12, skate: 10, glue: 20 }, late: 185, rich: .17,
       days: { dark: { n: '工廠停電' }, fog: { n: '蒸氣外洩', d: '整間都是蒸氣，走近才看得到老鼠，牠們也一樣。' }, rain: { n: '牛奶打翻了', d: '地板很滑，煞不住腳。機器聲大，老鼠比較聽不到槍聲。' }, cheese: { n: '起司剛出爐', d: '起司鼠特別多，別站著不動。' }, skate: { n: '趕貨日', d: '送貨員都踩滑板，騙牠們去撞牆。' }, haul: { n: '今天出貨' }, twins: { n: '鼠老大來巡視', d: '起司大廚和鼠老大都在，也有兩個保險箱。' } },
       jobs: { boss: '打倒起司大廚或鼠老大' } },
     // quiet：有吵醒度；rat：老鼠只看得到手電筒照的地方
-    hotel:   { n: '老鼠大飯店', d: '半夜都在睡，別吵醒牠們。', need: 3, boss: 'dozer', quiet: true, rat: .62, mix: { gun: 40, smg: 22, shield: 14, cheese: 12, skate: 12 }, late: 230, rich: .2,
+    hotel:   { n: '老鼠大飯店', s: '飯店', d: '半夜都在睡，別吵醒牠們。', need: 3, boss: 'dozer', quiet: true, rat: .62, mix: { gun: 40, smg: 22, shield: 14, cheese: 12, skate: 12 }, late: 230, rich: .2,
       days: { plain: { n: '安靜的晚上', d: '大家都睡了，只有警衛在巡邏。' }, dark: { n: '飯店停電' }, fog: { n: '浴場的熱氣', d: '整間都是熱氣，走近才看得到老鼠，牠們也一樣。' }, rain: { n: '剛打過蠟', d: '地板很滑，煞不住腳。外面在下雨，老鼠比較聽不到槍聲。' }, cheese: { n: '起司宵夜', d: '起司鼠特別多，別站著不動。' }, skate: { n: '滑板社住宿', d: '警衛都踩滑板，騙牠們去撞牆。' }, haul: { n: '新客人入住', d: '每個箱子多一樣，還更值錢。老鼠大隊會提早回來。' }, twins: { n: '鼠老大來度假', d: '打呼大王和鼠老大都在，也有兩個保險箱。' } },
       jobs: { boss: '打倒打呼大王或鼠老大' } } },
 

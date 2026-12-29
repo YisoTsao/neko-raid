@@ -1,0 +1,600 @@
+1|Uncle Ash
+2|Mango
+3|Inky
+4|Patch
+5|Slate
+6|Stripes
+7|Lands like a boulder
+8|3 extra lives. Landing stuns rats and crushes crates
+9|Slow, loud, and only 1 pounce
+10|Good at everything
+11|Time slows while pouncing. Stomps stun rats
+12|No real weak spot
+13|Here one second, gone the next
+14|Pounces leave a cardboard decoy. Sneak shots hurt more. Quiet guns
+15|3 fewer lives and softer stomps
+16|Hide behind a crate and pop out after it stops shooting
+17|It fires in long bursts, so pounce in and stomp it
+18|Don't shoot the front. Go around the back, or pounce and stomp
+19|Leave the white circle fast. When it turns red, it's about to blow
+20|It crouches before it charges. Step aside and let it hit a wall
+21|When you see the red line, dodge sideways or hide behind a container. Up close it's helpless
+22|Stuck in glue? Pounce to break free. Walk away from white circles
+23|The turret looks left and right. Stomp it from above when it turns away
+24|Take out the alarm rat first, or more and more will come
+25|Its gun overheats after a long burst. That's when to move in
+26|Dodge the rolling cheese and the white circles, then attack when it's out of breath
+27|Pounce away when the floor turns red. Hit it while it naps
+28|Bullets bounce off the front, so hit it from behind
+29|Both must go down together. Keep your distance first
+30|Follow the footprints. You can only hit it when it shows itself
+31|Trick it into a wall, then shoot when the cart tips over
+32|Turn your back on it and shoot when it peeks out
+33|The one with the gold crown is real. Get out of its way when it rolls
+34|the rolling cheese
+35|Pounce over it, or shoot it to bits
+36|a steam vent
+37|Step off when it hisses and turns red
+38|an exploding soda barrel
+39|Stand well back before you shoot soda barrels
+40|a bomb dropped by a rat
+41|Step away from a rat after you knock it out
+42|your own Tuna Cannon
+43|Keep some distance when you fire the Tuna Cannon
+44|Can Pistol
+45|Rat-a-tat SMG
+46|Big Mouth Shotgun
+47|Yarn Bouncer
+48|Laser Pointer
+49|Tuna Cannon
+50|Pillow Gun
+51|Pistol Rat
+52|SMG Rat
+53|Pot Lid Rat
+54|Cheese Rat
+55|Skater Rat
+56|Glue Rat
+57|Auto Turret
+58|Sniper Rat
+59|Guard Dog
+60|Cheese Chef
+61|Alarm Rat
+62|King Snore
+63|Sleepwalker
+64|Box Rat
+65|Mirror Rat
+66|Lucky
+67|Ducky
+68|Shadow Rat
+69|Ironhead
+70|Rat King
+71|Copy
+72|Golden Rat
+73|Big Boss Rat
+74|Escape within 6 minutes
+75|Lose 6 lives or fewer
+76|Bring out 5 blue or better items
+77|An ordinary day
+78|The rats are on patrol as usual.
+79|Market blackout
+80|You can't see far, and neither can the rats. Watch out for flashlights.
+81|Sea fog
+82|You only see rats up close, and it's the same for them.
+83|Heavy rain
+84|The ground is slippery. The rain is loud, so rats don't hear shots as well.
+85|Cheese festival
+86|Lots of Cheese Rats today. Don't stand still.
+87|Skateboard contest
+88|Skater Rats everywhere. Trick them into walls.
+89|Fresh fish delivery
+90|Every box holds one more item, and better ones. The whole gang comes back early.
+91|The boss's little brother
+92|Two Big Boss Rats today, and two safes.
+93|Knock out 3 rats in mid-air
+94|Stomp 4 rats
+95|Beat a Big Boss Rat
+96|Empty a safe
+97|Hit the bright zone 4 times
+98|Blast 5 watermelons
+99|Make a Skater Rat hit a wall
+100|Chase off 12 rats
+101|Escape within 2 minutes
+102|Lose 4 lives or fewer
+103|Bring out 3 blue or better items
+104|Smash 4 big cheese blocks
+105|Break 2 auto turrets
+106|Quietly stomp 4 sleeping rats
+107|Escape without waking the hotel
+108|Fish Bone
+109|Yarn Ball
+110|Empty Can
+111|Dried Fish
+112|Cat Wand
+113|Fresh Milk
+114|Silvervine
+115|Tuna Belly
+116|Golden Bell
+117|Lucky Cat
+118|Can Lid
+119|Mackerel
+120|Small Gear
+121|Gold Tooth
+122|Cat's Eye Gem
+123|Golden Fish
+124|Cheese Wheel
+125|Truffle Cheese
+126|Gold Spoon
+127|Cheese Crown
+128|Hotel Soap
+129|Towel Swan
+130|Gold Key Card
+131|Moon Pendant
+132|Trash Can
+133|Crate
+134|Fridge
+135|Safe
+136|Fish
+137|Odds and ends
+138|Treasure
+139|Good fish prices
+140|The fish you bring back sells for 30% more
+141|Big Bag
+142|2 more bag slots
+143|Hammy's treat
+144|One extra can
+145|Well oiled
+146|Your gear won't wear down this trip
+147|Inky's intel
+148|See the whole map from the start
+149|Inside help
+150|Exits open 60 seconds earlier
+151|Fresh from the bath
+152|Half the fish smell
+153|Rat Fish Market
+154|Market
+155|A big map. The deeper you go, the riskier and richer it gets.
+156|The ground is slippery. The rain is loud, so rats don't hear shots as well, and it washes off half the fish smell.
+157|Cheese Factory
+158|Factory
+159|Better loot, tougher rats.
+160|Factory blackout
+161|Steam leak
+162|Steam everywhere. You only see rats up close, and it's the same for them.
+163|Spilled milk
+164|The floor is slippery. The machines are loud, so rats don't hear shots as well.
+165|Fresh cheese
+166|Rush day
+167|The delivery rats ride skateboards. Trick them into walls.
+168|Shipping day
+169|The boss drops by
+170|The Cheese Chef and the Big Boss Rat are both here, and there are two safes.
+171|Beat the Cheese Chef or Big Boss Rat
+172|Grand Rat Hotel
+173|Hotel
+174|Everyone's asleep. Don't wake them.
+175|A quiet night
+176|Everyone's asleep. Only the guards are walking around.
+177|Hotel blackout
+178|Bathhouse steam
+179|Steam everywhere. You only see rats up close, and it's the same for them.
+180|Freshly waxed
+181|The floor is slippery. It's raining outside, so rats don't hear shots as well.
+182|Midnight cheese
+183|Skate club stay
+184|The guards ride skateboards. Trick them into walls.
+185|New guests
+186|The boss on vacation
+187|King Snore and the Big Boss Rat are both here, and there are two safes.
+188|Beat King Snore or the Big Boss Rat
+189|One exit only
+190|Only the exit farther from you works
+191|No slow motion
+192|You're still safe in the air, but time won't slow down
+193|Sharp reloads
+194|Miss the bright zone and you only get half a clip
+195|Big ears
+196|Rats hear and see farther
+197|Stuck cans
+198|Cans won't open. Every two stomps give back one life
+199|No time
+200|The whole gang comes much earlier, wave after wave
+201|Parting gift
+202|Rats drop a cheese bomb when they go down
+203|Hard hats
+204|Every rat's hat blocks three hits. Stomps don't care
+205|Empty stomach
+206|Start with half your lives
+207|Shades
+208|Bullets bounce off the front. Get behind it, or stomp
+209|Lucky and Ducky
+210|Pom-pom Hat
+211|If one goes down, it gets up in 5 seconds. Drop them together
+212|Little Ghost Hat
+213|Invisible except for footprints. Shows up just before it shoots
+214|Hard Hat
+215|Bulletproof. Trick it into a wall, then shoot when it tips
+216|Moon Nightcap
+217|Shots wake it and it runs. Quietly stomp it three times
+218|Little Box Hat
+219|It won't move while you look at it. Turn away and it peeks out
+220|The Rat King's Crown
+221|Makes copies, and turns into a giant cheese when it's losing
+222|Millet
+223|Wants to bite everything
+224|Sesame
+225|Never sleeps at night
+226|Puff
+227|Hates baths
+228|Pudding
+229|Jiggles when walking
+230|Nacho
+231|Smells of cheese
+232|Coal
+233|Found in the boiler
+234|Jelly
+235|Too squishy to hold
+236|Pepper
+237|Can't stop sneezing
+238|Cotton
+239|Thinks a pillow is Mom
+240|Socks
+241|Four white paws
+242|Mooncake
+243|Round, and rolls
+244|Little Prince
+245|Only eats freshly opened cans
+246|One extra can for every trip
+247|They help blow up balloons: 2 seconds less at the exit
+248|They help sell: everything sells for 15% more
+249|The family is complete: a family wreath for you
+250|Fish Backpack
+251|2 more slots, 10 in total
+252|2 more slots, 12 in total
+253|2 more slots, 14 in total
+254|Cat Bed
+255|Good sleep, 10 lives
+256|Better sleep, 11 lives
+257|Belly-up sleep, 12 lives
+258|Cat Tree
+259|Pounces recharge faster
+260|3 pounces in a row
+261|Even faster, and mid-air shots hurt more
+262|Scratching Post
+263|Stomps hurt more
+264|Stomps hurt more and stun longer
+265|Stomps also stun rats nearby
+266|Workbench
+267|A wider bright zone when reloading
+268|All guns do 15% more damage
+269|A wider bright zone and 50% more ammo
+270|Can Cupboard
+271|1 more can every trip
+272|Cans heal 1 more life
+273|Another can every trip
+274|Treasure Box
+275|Keep your best item when knocked out
+276|Keep your best 3 items when knocked out
+277|Also keep one gun you found, and gear wears half as much
+278|Bigger Den
+279|A wider room with a sofa, and 8 more storage slots
+280|A deeper room, Slate moves in, and 8 more storage slots
+281|A catnip greenhouse, Stripes moves in, and 10 more storage slots
+282|Telescope
+283|See the exits before you leave
+284|See the safes and the boss
+285|Choose where you go in
+286|Very fast, small bullets
+287|Hits hardest up close
+288|Bullets bounce off walls
+289|Goes through everything in a line
+290|Hurts a lot, and rats can't hear it
+291|A big blast. Not for sale
+292|Can
+293|Heals {0|life|lives}
+294|Golden Can
+295|Heals all your lives
+296|Litter Smoke
+297|Rats can't see you, dogs can't smell you
+298|Cardboard Armor
+299|{0} extra lives
+300|Used SMG
+301|A bit worn. A bargain from Uncle Ash
+302|Hot! 
+303|I'll take all of these!
+304|Prices change every trip, so you can wait for a good one.
+305|The rest is for your upgrades.
+306|Keep it or sell it, up to you.
+307|The storage is empty.
+308|Bring something back and I'll buy it.
+309|Sell
+310|${0} each
+311|{0} needed for upgrades
+312|Sell 1
+313|Sell all spares for ${0}
+314|Sell all for ${0}?
+315|Already have it
+316|<i class="has">Owned</i>
+317|Not in stock
+318|Buy? ${0}
+319|You need $
+320|Uncle Ash is out, so I'm minding the shop.
+321|Heading out? Take a look first.
+322|What you buy is yours. A knockout only wears it down.
+323|Guns and armor
+324|Take a snack with you.
+325|What you don't use comes home with you.
+326|Cans and smoke
+327|You have {0}
+328|Ammo {0} / {1}
+329|Main gun
+330|Second gun
+331|Wearing
+332|Broken. Repair it before you take it
+333|Leave
+334|Take
+335|Fix ${0}
+336|Like new
+337|Fix? ${0}
+338|Ammo full
+339|Ammo ${0}
+340|Sell ${0}
+341|Sell? ${0}
+342|For this trip
+343|Empty
+344|Armor
+345|None
+346|Bag
+347|{0} slots
+348|You have {0}, take up to {1}
+349|One less: {0}
+350|One more: {0}
+351|You always carry the Can Pistol, and it never runs out of ammo.
+352|Guns and armor
+353|Gear wears {0}% when you escape and {1}% when you're knocked out. At 0 it must be repaired before you can take it.
+354|No other guns yet. Buy one, or find one and bring it home.
+355|Storage
+356|{0} / {1} slots
+357|<u>For upgrades</u>
+358|<p class="nt2">Empty. What you bring back goes here.</p>
+359|{0}If it's full, the cheapest items are sold first.
+360|Worth ${0} in total. 
+361|Records
+362|Escapes
+363|{0}
+364|Best trip
+365|Jobs done
+366|{0}
+367|Best Till Dawn night
+368|{0|wave|waves}
+369|Earned from sales
+370|Spent
+371|Achievements
+372|Done
+373|Collection
+374|Not found yet
+375|, 
+376|Can Pistol only
+377|<u>A gun is broken. Fix it in Storage</u>
+378|Change gear
+379|Buy and sell
+380|Back Alley
+381|Main Street
+382|Market Stalls
+383|Container Yard
+384|Rat Gang Warehouse
+385|Sewer
+386|from the dock
+387|through the south drain
+388|through the alley drain
+389|the far end of the yard
+390|the yard's east gate
+391|the lighthouse
+392|the warehouse back door
+393|the warehouse office
+394|the north container gap
+395|the south container gap
+396|the end of Main Street
+397|the east side of the warehouse
+398|the warehouse vault
+399|the north yard
+400|the south yard
+401|Dock
+402|SNIPER RATS
+403|EXIT
+404|AGING
+405|HOT
+406|SHIPPING
+407|AGING ROOM: NO NIBBLING
+408|KITCHEN: NO CATS
+409|BOILER ROOM: HOT
+410|PACKING LINE
+411|ASH'S GUNS
+412|GO
+413|PATCH'S FIRST AID
+414|Exit door
+415|Uncle Ash and Hammy: shop
+416|Storage and gear
+417|Patch: cans and smoke
+418|Upgrade workshop
+419|Wanted board
+420|Kittens
+421|Wall of records
+422|It's roomier here. I'm sleeping on this side.
+423|Nice work on the room.
+424|I'll guard the den. You go.
+425|The catnip is growing so well... hehe...
+426|I'm Stripes. Big muscles, tiny courage.
+427|It's so warm in the greenhouse.
+428|QUIET PLEASE
+429|BANQUET HALL
+430|DINING ROOM
+431|BATHHOUSE
+432|LAUNDRY
+433|ROYAL SUITE: SHHH
+434|Tuna statue
+435|Rat head sign
+436|Crane
+437|Lighthouse
+438|Danger {0}
+439|Mew
+440|{0} (open)
+441|in {0}
+442|{0} (opens in {1})
+443|{0} kg{1}
+444|, {0}% slower
+445|Sort
+446|No fish smell in the sewer
+447|Fish smell: {0} m
+448|Safe
+449|?
+450|~
+451|Swap for {0}{1}
+452|Drops {0}. You can come back for it
+453|Pick up {0}{1}
+454|${0}, {1|slot|slots}{2}
+455|, fishy
+456|Swap for 
+457|Take 
+458|, dropping {0} (${1})
+459| and 
+460|{0}. Your bag is full and nothing in it is worth less
+461|!
+462|~
+463|{0} m
+464|Bag {0} / {1}
+465|${0} in total, {1} kg{2}. {3}
+466| (too heavy, {0}% slower)
+467|Fish worth ${0}. Dogs can smell you from {1} m away.
+468|No fish on you, so dogs can't smell you.
+469|{0|slot|slots}, {1} kg{2}
+470|Drop
+471|<p>Still empty. Go search some boxes.</p>
+472|A cat!
+473|Over there!
+474|The cat's here!
+475|Who's shooting?
+476|What was that?
+477|Ouch!
+478|My tail!
+479|Eek!
+480|Reloading!
+481|Where's my ammo?
+482|Hold on a sec!
+483|My crate!
+484|Whoa!
+485|Phew!
+486|Missed me~
+487|Squeak squeak!
+488|Where'd it go?
+489|Seeing things...
+490|Eat my cheese!
+491|Smell this!
+492|Watch this!
+493|Coming through!
+494|Who woke me up!
+495|The fish is all mine!
+496|Got you stuck!
+497|Don't move!
+498|Cat meatballs tonight!
+499|Who messed up my kitchen!
+500|Huff... puff...
+501|My back...
+502|I look great!
+503|Look at yourself!
+504|Move!
+505|Beep beep!
+506|My cart!
+507|Guess which one is me?
+508|Now I'm angry!
+509|Who... woke me...
+510|Give me back my pillow!
+511|Hehehe!
+512|You can't see me!
+513|So dizzy...
+514|Can't... stop...
+515|Hot hot hot!
+516|My gun's too hot!
+517|Tap Fish
+518|Press G to throw a fish
+519|{0}!
+520|Jackpot, meow!
+521|Got {0}
+522|Your old gun is on the ground. Walk back over it to swap again
+523|Catch!
+524|No fish on you
+525|{0} nearby
+526|No rats nearby
+527|Cat faces are enemies. Stars point to good boxes
+528|Waiting
+529|Get inside!
+530|Rats can't see you in the smoke. Dogs can't smell you for a few seconds after you leave
+531|Cheese smoke!
+532|Nobody can see through cheese smoke, not even the rats
+533|Sniff sniff
+534|A guard dog smells your fish. {0} and it will stop to eat
+535|Woof!
+536|Lost {0}!
+537|Dogs only steal fish and never bite. No fish, no problem
+538|Yum!
+539|Full
+540|Huh?
+541|No fish smell down here. The sewer is a quiet shortcut
+542|{0}: very risky, and the best loot
+543|Exit open: {0}
+544|Hm?
+545|Creak...
+546|Loose boards creak. Go around, or pounce over them
+547|The boss is snoring. Nobody hears your shots now
+548|Everyone's awake!
+549|The Alarm Rat wants to wake everyone. Stop it
+550|Stay still in the box and rats can't see you
+551|Found {0}!
+552|{0} is on your back. Escape to bring it home
+553|It woke up!
+554|It will fall asleep again when it's tired
+555|Asleep again
+556|{0} more
+557|It's peeking. Shoot!
+558|Asleep. Hit it!
+559|Bounced back!
+560|The front reflects bullets. Go behind it, or pounce and stomp
+561|Now the other one!
+562|It's up again!
+563|Hat off!
+564|Copies!
+565|It's a cheese ball!
+566|The one with the gold crown is real
+567|Dodge when it rolls, then hit it while it's dizzy
+568|Floor vents blow steam. Move when they hiss and turn red
+569|Stuck!
+570|You're stuck. Tap Pounce to break free
+571|You're stuck. Press Space to pounce free
+572|Pop!
+573|Rolling cheese! Pounce over it
+574|Thud!
+575|Uncle Ash's landing stuns rats nearby and crushes crates
+576|Inky leaves a decoy when hit, too. Run while they shoot the wrong one
+577|The rats are shooting the cardboard Inky. Sneak around and shoot
+578|Sneak attack!
+579|Got it!
+580|Stop biting!
+581|Good night!
+582|Boing!
+583|Wave {0}
+584|The rats are furious. Each hit now costs 2 lives
+585|The Golden Rat runs away. Catch it quickly
+586|The Golden Rat got away
+587|It's dawn!
+588|Cleared!
+589|${0}. Catch your breath
+590|So itchy!
+591|Pfft...
+592|Cool!
+593|MEEEOOOW!
+594|Fur explosion!
+595|Strike!
+596|{0} down!
+597|Mid-air knockout!
+598|2 in a row!
+599|3 in a row!
+600|4 in a row!
