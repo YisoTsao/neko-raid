@@ -6,15 +6,15 @@ const B = () => window.CFG.m1, size = k => B().size[k] || 1, kg = k => B().kg[k]
 const F = window.M1 = X => {
 const { S, p, M, C, R, rr, pick, ev, opt, sight, cover, free, nearFree, to, go, turn, fire, spawn, drop, wake, rollItem, ammoFor, mk, findNode, hunt, edge, ad, BRAIN, D0 } = Object.assign({ D0: X.grip }, X), K = C.m1, Q = {}, MX = C.maps.market;
 const zone = (x, z) => M.zoneOf(x, z), Z = M.zones; if (S.late === MX.late || S.late === C.waves.at) S.late = K.late; else if (M.day === 'haul' && !X.has('rush')) S.late = K.haul; else if (X.has('rush')) S.late = K.rush; const LV = opt.lvl || 0, OP = K.open[LV < 3 ? 0 : LV < 6 ? 1 : 2], CH = LV < 3 ? K.chase - 1 : K.chase;
-p.slots += K.slots; S.smog = []; S.offer = null; S.sense = null; p.wh = 0; S.zone = zone(p.x, p.z); S.path0 = 0;
+const PK = (opt.load || {}).perk, PX = C.store.perks; p.slots += K.slots; S.smog = []; S.offer = null; S.sense = null; p.wh = 0; S.zone = zone(p.x, p.z); S.path0 = 0;
 // 走過的地方才會出現在小地圖上
-const CS = 3, SW = Math.ceil(M.W / CS), SH = Math.ceil(M.H / CS); M.exits.forEach((e, i) => { e.at = opt.first || (opt.lvl || 0) < 1 ? 0 : i ? OP[1] : OP[0]; e.on = !e.at; }); S.map = { cs: CS, w: SW, h: SH, seen: new Uint8Array(SW * SH), n: 0 };
+const CS = 3, SW = Math.ceil(M.W / CS), SH = Math.ceil(M.H / CS); M.exits.forEach((e, i) => { e.at = opt.first || (opt.lvl || 0) < 1 ? 0 : (i ? OP[1] : OP[0]) - (PK === 'early' ? PX.early.x : 0); e.on = !e.at; }); S.map = { cs: CS, w: SW, h: SH, seen: new Uint8Array(SW * SH), n: 0 }; if (PK === 'map') { S.map.seen.fill(1); S.map.n = SW * SH; }
 const look = () => { const r = 10.5; for (let j = Math.max(0, (p.z - r) / CS | 0); j < Math.min(SH, (p.z + r) / CS + 1); j++) for (let i = Math.max(0, (p.x - r) / CS | 0); i < Math.min(SW, (p.x + r) / CS + 1); i++) if (H((i + .5) * CS - p.x, (j + .5) * CS - p.z) < r && !S.map.seen[j * SW + i]) { S.map.seen[j * SW + i] = 1; S.map.n++; } };
 
 // ===== 背包：格子、重量、腥味 =====
 Q.used = () => p.bag.reduce((a, k) => a + size(k), 0); Q.kg = () => p.bag.reduce((a, k) => a + kg(k), 0); Q.fishV = () => p.bag.reduce((a, k) => a + (fishy(k) ? C.items[k].v : 0), 0);
 Q.slow = () => 1 - cl((Q.kg() - K.heavy) * K.drag, 0, K.dragMax);
-const nose = v => v ? Math.min(K.nose[2], K.nose[0] + Math.sqrt(v) * K.nose[1]) * (M.day === 'rain' ? K.rain : 1) : 0; Q.noseOf = nose; Q.nose = () => S.zone === 'sewer' ? 0 : nose(Q.fishV());
+const nose = v => v ? Math.min(K.nose[2], K.nose[0] + Math.sqrt(v) * K.nose[1]) * (M.day === 'rain' ? K.rain : 1) * (PK === 'nose' ? PX.nose.x : 1) : 0; Q.noseOf = nose; Q.nose = () => S.zone === 'sewer' || S.t < p.veiled ? 0 : nose(Q.fishV());
 const fits = id => Q.used() + size(id) <= p.slots; const put = (id, o) => { p.bag.push(id); X.peak(); ev('got', { o: o || { k: 'item', id } }); };
 // 背包滿了：丟哪幾樣最不心疼
 const swap = id => { const need = Q.used() + size(id) - p.slots; if (need <= 0) return { out: [], lose: 0 }; const n = p.bag.length, v = i => C.items[p.bag[i]].v, s = i => size(p.bag[i]); let best = null; const tryIt = l => { if (l.reduce((a, i) => a + s(i), 0) < need) return; const c = l.reduce((a, i) => a + v(i), 0); if (!best || c < best.lose) best = { out: l, lose: c }; }; for (let i = 0; i < n; i++) { tryIt([i]); for (let j = i + 1; j < n; j++) tryIt([i, j]); } return best; }; Q.swap = swap;

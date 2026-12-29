@@ -1,0 +1,7 @@
+import { open } from './lib.mjs'; import fs from 'fs';
+const [, , kind = 'desk', out = '/tmp/den'] = process.argv, V = { desk: { w: 1280, h: 720 }, port: { w: 390, h: 844, touch: true }, land: { w: 844, h: 390, touch: true } }[kind];
+const { g, errs, close } = await open(Object.assign({ root: '/home/user/cat', walk: 1 }, V)); g.setDefaultTimeout(15000);
+await g.evaluate(() => { document.querySelector("#coach").remove; GAME.manual = true; GAME.save.tour = new Proxy({}, { get: (t, k) => k === "toJSON" ? undefined : 1 }); Object.assign(GAME.save, { runs: 9, outs: 6, money: 940, best: 1210, jobs: 4 }); GAME.save.st = { can0: 4, yarn: 3, fish: 2, mack: 3, nip: 1, gem: 1, can: 2, smoke: 1, tooth: 1 }; GAME.save.arm = { smg: { res: 80, hp: 64 }, laser: { res: 12, hp: 0 }, box: { hp: 88 } }; Object.assign(GAME.save.load, { main: 'smg', sub: null, box: true, can: 2, gold: 0, smoke: 1 }); GAME.save.up = { bag: 2, bed: 2, tree: 1, claw: 2, work: 2, cans: 1, keep: 1, view: 1, room: +(new URLSearchParams(location.search).get('room') || 0) }; GAME.save.kits = { mi: 1, zhima: 1, sock: 1 }; GAME.store(); GAME.prep(); for (let i = 0; i < 40; i++) GAME.step(1 / 60, i === 39); });
+await g.screenshot({ path: `${out}_${kind}_walk.png` });
+for (const n of [1, 5, 6, 2, 7]) { await g.evaluate(n => { GAME.setTab(n); for (let i = 0; i < 40; i++) GAME.step(1 / 60, i === 39); }, n); await g.screenshot({ path: `${out}_${kind}_${n}.png` }); }
+console.log(kind, errs.slice(0, 6), await g.evaluate(() => JSON.stringify(GAME.info()))); await close();

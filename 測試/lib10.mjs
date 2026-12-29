@@ -1,0 +1,4 @@
+// 收集代打每一趟真的帶了什麼，給 10 局價錢表用
+import { playm } from './botm.mjs'; import { KS } from './bots.mjs'; import fs from 'fs';
+const [, , LV, who] = process.argv, lv = +LV, out = []; for (const q of ['out', 'deep']) for (let i = 0; i < 16; i++) { const { S, t } = playm(KS[who], 3000 + i * 71 + lv * 7, { day: 'plain', up: {}, lvl: lv, start: ['dock', 'drain', 'north'][i % 3], first: lv === 0, load: lv ? { guns: [{ id: 'smg', res: 96 }] } : {} }, { k: q, v: [300, 420, 480, 520][Math.min(3, lv / 2 | 0)], T: [160, 220, 300, 380][Math.min(3, lv / 2 | 0)] }); out.push({ lv, who, q, ok: S.state === 'out', t, bag: S.p.bag.slice(), v: S.value(), guns: S.p.guns.filter(g => g.id !== 'pistol').map(g => ({ id: g.id, res: Math.min(999, g.res + g.mag) })), cans: S.p.cans }); }
+fs.writeFileSync(`/tmp/lib_${lv}_${who}.json`, JSON.stringify(out)); console.log(lv, who, out.filter(o => o.ok).length, out.length);

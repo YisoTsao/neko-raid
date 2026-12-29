@@ -1,4 +1,4 @@
-import fs from 'fs'; import vm from 'vm'; globalThis.window = globalThis; const R = process.env.GR || '/home/user/cat/'; for (const f of ['config.js', 'night.js', 'pals.js', 'map.js', 'dock.js', 'm1.js', 'sim.js']) if (fs.existsSync(R + f)) vm.runInThisContext(fs.readFileSync(R + f, 'utf8'), f);
+import fs from 'fs'; import vm from 'vm'; globalThis.window = globalThis; const R = process.env.GR || '/home/user/cat/'; for (const f of ['config.js', 'night.js', 'pals.js', 'map.js', 'dock.js', 'm1.js', 'sim.js', 'store.js']) if (fs.existsSync(R + f)) vm.runInThisContext(fs.readFileSync(R + f, 'utf8'), f);
 // 舊的規則測試不算出生那 5 秒（出生安全另外在 rules8 測）
 if (/rules[2-8]?\.mjs$|m0_sim/.test(process.argv[1] || '') || process.env.OLD) CFG.oldMarket = true;
 if (/rules[2-7]?\.mjs$/.test(process.argv[1] || '')) { const s0 = globalThis.SIM; globalThis.SIM = Object.assign(o => s0(Object.assign({ safe: 0 }, o)), s0); }
