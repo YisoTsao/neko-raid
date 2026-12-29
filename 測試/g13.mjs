@@ -1,0 +1,9 @@
+// 遊戲裡的樣子：node g13.mjs <root> <前綴> [w h]
+import { open } from './lib.mjs'; const [root, pre, w = 1216, h = 684] = process.argv.slice(2);
+const SV={money:2345,best:940,runs:16,outs:12,hero:1,taught:20,jobs:6,up:{view:3,room:3},map:'market',kits:{mi:1,coal:1,budin:1,chip:1,puff:1,zhima:1,jelly:1,pepper:1},pal:['mi'],night:{best:9,runs:3,dawn:0,seen:{}},st:{can:3},arm:{smg:{res:80,hp:70}},open:{t3:true,t4:true},tour:{},les:{},ver:2,rev:1};
+const { g, errs, close } = await open({ w: +w, h: +h, root, walk: 1, save: SV, touch: +w < 700 }); const S = n => g.screenshot({ path: `/tmp/${pre}_${n}.png` });
+await g.evaluate(() => { GAME.manual = true; for (let i = 0; i < 40; i++) GAME.step(1 / 60, i > 37); }); await S('title');
+await g.evaluate(() => { GAME.prep(); for (let i = 0; i < 40; i++) GAME.step(1 / 60, i > 37); }); await S('home'); await g.evaluate(() => { HOME.goto && 0; }); 
+const go = async (m, ks, n) => { await g.evaluate(([m, ks]) => { GAME.prep(); GAME.save.map = m; GAME.opt = { map: m, seed: 5, day: 'plain' }; GAME.begin(); for (let i = 0; i < 20; i++) GAME.step(1 / 60, i === 19); const S = GAME.S; S.foes.length > ks.length && S.foes.splice(ks.length); window.PK = () => { }; const p = S.p; ks.forEach((k, i) => { const f = S.foes[i]; if (!f) return; const a = i / ks.length * Math.PI * 2 + .3, r = 3.3; const d = CFG.foes[k]; if (d) { f.k = k; f.d = d; f.hp = f.max = d.hp; f.guard = d.guard; } f.x = p.x + Math.cos(a) * r; f.z = p.z + Math.sin(a) * r; f.st = 'fight'; f.sub = 'rest'; f.see = 1; f.face = -a - Math.PI / 2; }); p.inv = 9; S.step = () => {}; for (let i = 0; i < 3; i++) GAME.step(1 / 600, i === 2); }, [m, ks]); await S(n); };
+await go('market', ['gun', 'smg', 'shield', 'skate', 'cheese', 'snipe', 'dog'], 'market'); await go('factory', ['gun', 'glue', 'chef', 'turret', 'smg'], 'factory'); await go('hotel', ['gun', 'smg', 'cheese', 'shield'], 'hotel');
+console.log(errs.filter(e => !/depre|ReadP/.test(e))); await close();

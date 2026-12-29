@@ -41,7 +41,7 @@
 41|Step away from a rat after you knock it out
 42|your own Tuna Cannon
 43|Keep some distance when you fire the Tuna Cannon
-44|Can Pistol
+44|Trusty Pistol
 45|Rat-a-tat SMG
 46|Big Mouth Shotgun
 47|Yarn Bouncer
@@ -348,7 +348,7 @@
 348|You have {0}, take up to {1}
 349|One less: {0}
 350|One more: {0}
-351|You always carry the Can Pistol, and it never runs out of ammo.
+351|You always carry the Trusty Pistol, and it never runs out of ammo.
 352|Guns and armor
 353|Gear wears {0}% when you escape and {1}% when you're knocked out. At 0 it must be repaired before you can take it.
 354|No other guns yet. Buy one, or find one and bring it home.
@@ -373,7 +373,7 @@
 373|Collection
 374|Not found yet
 375|, 
-376|Can Pistol only
+376|Trusty Pistol only
 377|<u>A gun is broken. Fix it in Storage</u>
 378|Change gear
 379|Buy and sell

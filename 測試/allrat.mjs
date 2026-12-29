@@ -1,0 +1,1 @@
+import { open } from './lib.mjs'; const { g, errs, close } = await open({ w: 300, h: 200, root: '/home/user/cat' }); console.log(await g.evaluate(() => Object.keys(CFG.foes).map(k => { try { MODEL.rat(CFG.foes[k].look || k); return k + ' ok'; } catch (e) { return k + ' ' + e.message; } }).join('; '))); console.log(errs.filter(e => !/depre|ReadP/.test(e))); await close();

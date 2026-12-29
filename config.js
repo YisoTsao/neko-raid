@@ -30,7 +30,7 @@ window.CFG = {
   reload: { a: .46, b: .68, hot: 1.35, miss: .35 },
 
   guns: {
-    pistol:  { name: '罐頭手槍', dmg: 27, rof: 5.6, mag: 12, rel: 1.15, spread: .018, bloom: .04, max: .2, speed: 46, range: 17, n: 1, knock: 3.2, kick: .55, noise: 11, din: 4.5, res: Infinity },
+    pistol:  { name: '隨身手槍', dmg: 27, rof: 5.6, mag: 12, rel: 1.15, spread: .018, bloom: .04, max: .2, speed: 46, range: 17, n: 1, knock: 3.2, kick: .55, noise: 11, din: 4.5, res: Infinity },
     smg:     { name: '嗒嗒衝鋒槍', dmg: 14, rof: 13.5, mag: 32, rel: 1.45, spread: .035, bloom: .017, max: .19, speed: 48, range: 15, n: 1, knock: 1.7, kick: .34, noise: 13, din: 2.4, res: 96, box: 48, price: 180 },
     shotgun: { name: '大聲公散彈槍', dmg: 15, rof: 1.45, mag: 6, rel: 1.75, spread: .16, bloom: .05, max: .26, speed: 40, range: 9.5, n: 9, knock: 3.4, kick: 1.25, noise: 15, din: 10, res: 18, box: 12, price: 180 },
     bounce:  { name: '毛線彈跳槍', dmg: 34, rof: 3.4, mag: 9, rel: 1.4, spread: .012, bloom: .03, max: .12, speed: 25, range: 26, n: 1, knock: 4, kick: .6, noise: 11, din: 5, res: 27, box: 14, price: 200, hops: 3 },
@@ -79,7 +79,7 @@ window.CFG = {
     kg: { bone: .2, lid: .1, can0: .2, yarn: .3, wand: .4, fish: .5, mack: 1.2, belly: 2.6, goldf: 4, milk: 1, nip: .2, bell: .6, lucky: 3, gear: 1, tooth: .4, gem: .3 }, heavy: 5, drag: .018, dragMax: .15, // 超過 heavy 公斤，每公斤慢 drag
     fishy: ['bone', 'fish', 'mack', 'belly', 'goldf'], nose: [2.6, .5, 17], rain: .5, // 腥味傳多遠：底、乘上魚貨總價開根號、上限
     slots: 4,                                   // 魚市場的背包多幾格
-    guns: 2,                                    // 除了罐頭手槍，還能帶幾把
+    guns: 2,                                    // 除了隨身手槍，還能帶幾把
     sense: { cd: 20, T: 5, foe: 22, loot: 46 }, // 鬍鬚：冷卻、持續、感應多遠
     open: [[150, 270], [230, 350], [300, 420]], haul: 370, rush: 370,                           // 兩個撤離點各在第幾秒打開（第一趟一開始就開著）
     safe: [.05, .4, .42, .13], late: 490, boxes: { trash: [1, 2], chest: [2, 3], fridge: [2, 3], safe: [4, 4] },

@@ -41,7 +41,7 @@
 打倒老鼠之後，離牠遠一點	config.js:24
 自己的鮪魚砲	config.js:24
 鮪魚砲要離遠一點才開	config.js:24
-罐頭手槍	config.js:33
+隨身手槍	config.js:33
 嗒嗒衝鋒槍	config.js:34
 大聲公散彈槍	config.js:35
 毛線彈跳槍	config.js:36
@@ -348,7 +348,7 @@
 有 {0} 個，最多帶 {1}	denui.js:20
 {0}少帶一個	denui.js:20
 {0}多帶一個	denui.js:20
-罐頭手槍永遠帶著，子彈用不完。	denui.js:20
+隨身手槍永遠帶著，子彈用不完。	denui.js:20
 槍和盔甲	denui.js:20
 活著回來磨損 {0}%，被打昏磨損 {1}%。磨到 0 就要修好才能帶。	denui.js:20
 還沒有別的槍。去買一把，或在外面撿到再帶回來。	denui.js:20
@@ -373,7 +373,7 @@
 圖鑑	denui.js:22
 還沒帶回來	denui.js:22
 、	denui.js:27
-只有罐頭手槍	denui.js:27
+只有隨身手槍	denui.js:27
 <u>有槍壞了，去倉庫修</u>	denui.js:27
 換裝備	denui.js:27
 去買賣	denui.js:27
