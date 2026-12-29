@@ -1,0 +1,17 @@
+// 紅圈：同一個場面拍照、量直徑。node m0_ring.mjs 版本資料夾 [寬 高]
+import { open } from './lib.mjs'; const root = process.argv[2], V = root.split('/').pop(), w = +(process.argv[3] || 1280), h = +(process.argv[4] || 720); const { g, errs, close } = await open({ w, h, root }); const out = [];
+const setup = (map = 'market', o = {}) => g.evaluate(([map, o]) => { GAME.manual = true; Object.assign(GAME.save, { runs: 3, outs: 4, map, seen: { steam: 9, turret: 9 } }); GAME.seed = 5; GAME.opt = Object.assign({ map, start: undefined, day: 'plain', god: true }, o); GAME.prep(); GAME.begin(); const S = GAME.S; for (const e of S.foes) { e.x = 2; e.z = 2; e.home = [[2, 2]]; } S.foes.length = 0; for (let i = 0; i < 90; i++) GAME.step(1 / 60); }, [map, o]);
+const px = r => g.evaluate(r => { const p = GAME.S.p, a = GAME.scr(p.x - r, .05, p.z), b = GAME.scr(p.x + r, .05, p.z), c = GAME.scr(p.x, .05, p.z - r), d = GAME.scr(p.x, .05, p.z + r); return [Math.round(b[0] - a[0]), Math.round(d[1] - c[1])]; }, r);
+const snap = async n => { await g.waitForTimeout(100); await g.evaluate(() => { GAME.step(1 / 600, true); if (GAME.ov) GAME.ov(1 / 600); }); await g.screenshot({ path: `o/m0/ring-${V}-${n}${w === 1280 ? '' : '-' + w}.png` }); };
+try { await setup();
+ // 撤離圈
+ await g.evaluate(() => { const S = GAME.S, e = S.M.exits[0]; S.p.x = e.x - 3.2 > 2 ? e.x - 3.2 : e.x + 3.2; S.p.z = e.z; for (let i = 0; i < 60; i++) GAME.step(1 / 60); S.exit = null; }); await snap('exit'); out.push(['撤離圈 半徑 2.3', await px(2.3)]);
+ // 兩隻起司鼠同時丟
+ await setup(); await g.evaluate(() => { const S = GAME.S, p = S.p; p.x = 24; p.z = 12; for (let i = 0; i < 50; i++) GAME.step(1 / 60); const r = CFG.foes.cheese.boom; S.lob.push({ x0: 30, z0: 8, x: 24.6, z: 12.3, t: 0, T: .95, r }, { x0: 18, z0: 8, x: 23, z: 11.4, t: 0, T: .95, r }); for (let i = 0; i < 24; i++) GAME.step(1 / 60); }); await snap('cheese'); out.push(['起司鼠的紅圈 半徑 1.75', await px(1.75)]); await g.evaluate(() => { for (let i = 0; i < 18; i++) GAME.step(1 / 60); }); await snap('cheese2');
+ // 老大灑起司雨
+ await setup(); await g.evaluate(() => { const S = GAME.S, p = S.p; p.x = 24; p.z = 12; for (let i = 0; i < 50; i++) GAME.step(1 / 60); for (const [x, z, t] of [[24, 12, .5], [26.2, 12.9, .5], [22.3, 10.9, .1], [24.6, 13.8, .1]]) S.lob.push({ x0: 30, z0: 8, x, z, t, T: 1.2, r: 1.6 }); for (let i = 0; i < 10; i++) GAME.step(1 / 60); }); await snap('rain'); out.push(['老大起司雨 半徑 1.6 四個', await px(1.6)]);
+ // 工廠蒸氣孔
+ await setup('factory'); await g.evaluate(() => { const S = GAME.S, v = S.vents[0]; S.p.x = v.x + 1.8; S.p.z = v.z + .4; for (let i = 0; i < 60; i++) GAME.step(1 / 60); }); await snap('vent'); out.push(['蒸氣孔 半徑 1.05', await px(1.05)]);
+ // 老大：巡邏、瞄準
+ await setup(); await g.evaluate(() => { const S = GAME.S, p = S.p; p.x = 24; p.z = 12; const a = S.spawn('gun', 28, 10); Object.assign(a, { st: 'fight', sub: 'aim', t: .1, last: [24, 12], face: -1.1 }); const b = S.spawn('gun', 20, 10); const d = S.spawn('skate', 26, 15.5); Object.assign(d, { st: 'fight', sub: 'aim', t: .3, last: [24, 12], face: Math.atan2(-2, -3.5) }); GAME.view.x = 24; GAME.view.z = 12; GAME.view.d = 16.2; for (const e of [a, d]) e.t = .2; for (let i = 0; i < 2; i++) GAME.step(1 / 60); }); await snap('aim');
+} catch (e) { console.log('ERR', e.message.slice(0, 500)); } for (const [n, [a, b]] of out) console.log(V, `${w}×${h}`, n, `直徑 ${a}×${b} px，佔畫面高 ${Math.round(b / h * 100)}%，佔畫面寬 ${Math.round(a / w * 100)}%`); console.log(errs.filter(e => !/deprecated|ReadPixels|ERR_|Failed to load/.test(e)).slice(0, 4)); await close();
