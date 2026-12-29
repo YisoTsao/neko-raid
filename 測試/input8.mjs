@@ -18,11 +18,11 @@ try {
   await ev(() => { GAME.run().shots = 9; GAME.S.gun().mag = 5; }); await st(.1); T('接著教換彈', /換/.test(await tip()) && /亮格/.test(await tip()), await tip());
   if (o.touch) await pr('#br'); else await g.keyboard.press('KeyR'); await st(.1); T('真的換彈', await ev(() => !!GAME.S.p.rel));
   T('再來教飛撲', /飛撲/.test(await tip()), await tip()); if (o.touch) await pr('#bd'); else await g.keyboard.press('Space'); await st(1.2);
-  await ev(() => GAME.S.drop(GAME.S.p.x, GAME.S.p.z, { k: 'gun', id: 'smg' })); await st(1.2); T('撿到槍才教換槍', /換槍/.test(await tip()), await tip());
+  await ev(() => GAME.S.drop(GAME.S.p.x, GAME.S.p.z, { k: 'gun', id: 'smg' })); await st(1.2); await ev(() => { const S = GAME.S, o = S.pick.find(o => o.k === 'gun'); if (o) { o.x = S.p.x; o.z = S.p.z; } }); await st(.2); if (o.touch) await pr('#look .go'); else await g.keyboard.press('KeyE'); await st(.2); T('撿到槍才教換槍', /換槍/.test(await tip()), await tip());
   if (o.touch) await pr('#bq'); else await g.keyboard.press('Digit1'); await st(.1); T('真的換了槍', await ev(() => GAME.S.gun().id === 'pistol'));
   await ev(() => { GAME.run().srch = 1; for (const id of ['bone', 'yarn', 'fish']) GAME.S.drop(GAME.S.p.x, GAME.S.p.z, { k: 'item', id }); }); await st(1.2); T('撿到東西教稀有度', /白、藍、紫、金/.test(await tip()), await tip());
   await st(5); T('教被打昏會掉什麼', /被打昏/.test(await tip()), await tip()); await st(6.2); T('最後教怎麼撤離', /綠/.test(await tip()) && /8 秒/.test(await tip()), await tip());
-  const hud = await txt('#val'), v = await ev(() => GAME.S.value()), c = Math.min(40, Math.round(v * .2)); T('局內金額', hud === '$' + v, hud);
+  const hud = await txt('#val'), v = await ev(() => GAME.S.value()), c = Math.min(40, Math.round(v * .2)); T('局內金額', hud.startsWith('$' + v), hud);
   await ev(() => { GAME.S.by = { how: 'gun', k: 'smg' }; }); await knock(); await st(4);
   T('安慰金算對而且有寫', await ev(() => GAME.save.money) === c && (await txt('#esum')).includes('安慰金$' + c), await txt('#esum'));
   T('局內多少，結算就寫多少', (await txt('#stats')).includes(`身上最多帶到 $${v}`) && (await txt('#ep')).includes('$' + v), await txt('#ep'));

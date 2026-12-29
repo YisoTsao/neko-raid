@@ -1,0 +1,7 @@
+// 另外兩張圖和鬧到天亮：同一個 seed 跟第九版一步一步比，完全一樣才算沒動到
+import crypto from 'crypto'; import './bots.mjs'; import { play, KS, bot } from './bots.mjs';
+const rnd = Math.random; let s = 1; Math.random = () => (s = (s * 16807) % 2147483647) / 2147483647; const h = crypto.createHash('sha1'); const out = {};
+const run = (n, f) => { s = 12345; const g = crypto.createHash('sha1'); f(g); out[n] = g.digest('hex').slice(0, 12); };
+for (const m of ['factory', 'hotel']) for (const [i, d] of ['plain', 'dark', 'rain', 'twins'].entries()) run(m + d, g => { const { S, t, ec } = play(KS[['普通', '新手', '高手', '普通'][i]], 500 + i, { map: m, day: d, start: MAP.maps[m].starts[i % 3].id, hero: [1, 0, 2, 1][i], kit: null, lvl: i * 3 }); g.update(JSON.stringify([S.state, t, S.p.x, S.p.z, S.p.lives, S.p.bag, S.stat, ec])); });
+for (const m of ['market', 'factory', 'hotel']) run('night' + m, g => { const S = SIM({ map: m, seed: 77, start: MAP.maps[m].starts[0].id, lvl: 0, load: {}, night: { seed: 7, maps: [m], w: 0, lv: {}, cash: 0 } }), st = {}; let n = 0; for (let i = 0; i < 60 * 150 && S.state === 'play'; i++) { if (S.night.phase === 'pick') { const q = S.night.q[0]; S.night.choose(q.ids[0]); if (S.night.phase === 'move') break; } S.step(bot(S, KS.普通, st), 1 / 60); n += S.ev.length; S.ev.length = 0; } g.update(JSON.stringify([S.state, S.t, S.p.x, S.p.z, S.p.lives, n, S.night.o.w, S.night.o.cash, S.stat])); out['night' + m + 'w'] = S.night.o.w; });
+console.log(JSON.stringify(out));

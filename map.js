@@ -2,7 +2,7 @@
 (() => {
 'use strict';
 const TALL = { wall: 1.75, cont: 2.1, shelf: 1.7, truck: 1.9, house: 2.3, fridge: 1.5, tank: 1.8, rack: 1.75, boiler: 2, press: 1.9, stove: 1.3, closet: 1.75, pillar: 2.3 }, LOW = { crate: .85, stall: .85, ice: .85, sack: .72, trash: .85, chest: .7, safe: .95, table: .85, pipe: .7, block: .9, bed: .6, bigbed: .7, sofa: .72, trolley: .95, desk: 1, fount: .7, piano: 1, washer: .98, rock: .8, case: .85 };
-const MAPS = {}, MAP = window.MAP = { W: 48, H: 38, maps: MAPS };
+const MAPS = {}, MAP = window.MAP = { W: 48, H: 38, maps: MAPS, TALL, LOW };
 MAPS.market = { id: 'market', cages: [[8, 11.4], [38.6, 11.2], [32, 20.8], [40, 26.2], [15.4, 30.6], [26.4, 9.9]], soft: 'crate', belts: [], pools: [], vents: [], guards: [], guardN: 0, arena: [[23.4, 16.8, 27.4, 16.8], [37.6, 26, 38.4, 20], [26.4, 32, 29, 30.4], [8, 10.8, 11.6, 11.2], [38.6, 7, 36, 11.4]],
   rects: [
     // 外牆
@@ -160,6 +160,7 @@ MAPS.hotel = { id: 'hotel', soft: 'case', arena: [[24, 12, 34.8, 12], [24.2, 27.
 // ===== 抽一趟的佈置。同一個 seed 一定抽出同一張 =====
 // o: { map 哪張地圖, day 今天的狀況, start 起點, first 第一次玩（固定從碼頭、普通的一天）, lvl 撤離成功幾次 }
 MAP.make = (seed, o = {}) => {
+  if ((o.map || 'market') === 'market' && !o.night && !o.old && MAPS.dock && !window.CFG.oldMarket) return MAPS.dock.plan(seed, o);
   const C = window.CFG, Q = MAPS[o.map || 'market'], MC = C.maps[Q.id], H = Math.hypot; let sd = seed % 2147483646 + 1; const R = () => (sd = (sd * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 5; i++) R(); const mix = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = R() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; }; const wpick = w => { let s = 0; for (const k in w) s += w[k]; let q = R() * s; for (const k in w) if ((q -= w[k]) <= 0) return k; return Object.keys(w)[0]; };
   const day = C.days[o.day || 'plain'], st = Q.starts.find(s => s.id === o.start) || Q.starts[0], [sx, sz] = st.at, far = (x, z, d) => H(x - sx, z - sz) > d;
   // 撤離點：離起點遠，彼此也遠

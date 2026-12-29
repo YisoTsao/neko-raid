@@ -17,7 +17,7 @@ window.CFG = {
   // 被打昏的時候說是誰、下次怎麼辦
   why: {
     gun: '躲在箱子後面，等牠射完再探頭打', smg: '牠一次射很多發，飛撲過去踩牠最快', shield: '正面打不動，繞到背後或飛撲踩牠', cheese: '地上亮白圈就快走開，變紅就要炸了', skate: '牠蹲下來就是要衝了，往旁邊閃，讓牠撞牆',
-    glue: '被黏住就飛撲掙脫，看到白圈先走開', turret: '砲台會左右看，趁牠轉頭從上面踩下去', bell: '先打鬧鐘鼠，不然會越來越多隻', boss: '牠射完槍會過熱，那時候再靠近打', chef: '先躲滾過來的起司和白圈，牠喘氣時再打', dozer: '地上變紅就飛撲跳開，牠睡著再打',
+    snipe: '看到紅線就往旁邊閃，或躲到貨櫃後面。靠近牠就沒轍了', glue: '被黏住就飛撲掙脫，看到白圈先走開', turret: '砲台會左右看，趁牠轉頭從上面踩下去', bell: '先打鬧鐘鼠，不然會越來越多隻', boss: '牠射完槍會過熱，那時候再靠近打', chef: '先躲滾過來的起司和白圈，牠喘氣時再打', dozer: '地上變紅就飛撲跳開，牠睡著再打',
     mirror: '正面的子彈會彈回來，繞到背後打', daji: '兩隻要一起打倒，先離牠們遠一點', xiaoji: '兩隻要一起打倒，先離牠們遠一點', ghost: '看腳印找牠，牠現身才打得到', cart: '騙牠撞牆，翻車了再打', boxy: '轉身背對牠，牠探頭再打', king: '戴金色皇冠的才是真的，躲開牠滾過來',
     wheel: ['滾動的大起司', '飛撲跳過去，或開槍打碎它'], steam: ['蒸氣孔', '聽到嘶聲、孔變紅就離開'], soda: ['爆開的汽水桶', '打汽水桶之前先站遠一點'], bomb: ['老鼠掉的炸彈', '打倒老鼠之後，離牠遠一點'], self: ['自己的鮪魚砲', '鮪魚砲要離遠一點才開'] },
   safe: 5,                                     // 出生安全：剛進門幾秒內不會被打到
@@ -44,6 +44,8 @@ window.CFG = {
     skate:  { name: '滑板鼠', hp: 66, speed: 4.6, r: .42, aim: .6, rest: 1.1, dash: 12.5, dashT: .95 },
     glue:   { name: '黏膠鼠', hp: 58, speed: 3.4, r: .42, aim: .65, rest: 2.6, boom: 1.35 },
     turret: { name: '自動砲台', hp: 120, speed: 0, r: .5, burst: 9, gap: .11, aim: .75, rest: 1.5, bspeed: 14.5, spread: .09, turn: 1.7, fixed: true },
+    snipe:  { name: '狙擊鼠', hp: 50, speed: 3.2, r: .42, aim: 1.5, rest: 2.4, bspeed: 34, spread: .004, eye: 25, look: 19 },
+    dog:    { name: '巡邏犬', hp: 170, speed: 4.75, r: .46, dog: true },
     chef:   { name: '起司大廚', big: true, hp: 760, speed: 2, r: .85, aim: .9, rest: 2.7, turn: 2.2 },
     bell:   { name: '鬧鐘鼠', hp: 44, speed: 4.1, r: .42, aim: .6, rest: 2.4, boom: 1.6 },
     dozer:  { name: '打呼大王', big: true, hp: 820, speed: 2.1, r: .85, aim: .75, rest: 3.2, turn: 2.4, bspeed: 9.5, spread: .02 },
@@ -65,6 +67,21 @@ window.CFG = {
   exit: { hold: 8, r: 2.3, rats: [[.4, 3], [4, 2]] },
   // ===== 只有飯店：吵醒度。滿 100 就全部醒來。snore 是老大打呼的週期和長度，打呼時開槍沒人聽到 =====
   din: { fade: 4.5, wait: 1.1, snore: [8.5, 2.9], squeak: 9, prop: 4, alarm: 6.5, quiet: .3 },
+
+  // ===== 新的魚市場（M1）=====
+  m1: {
+    jobs: { fast: { n: '6 分鐘內撤離', limit: 360 }, tough: { n: '全程最多掉 6 條命', maxHurt: 6 }, blue: { n: '帶出 5 樣藍色以上的東西', c: 5 } }, // 魚市場變大以後，這三個委託跟著改
+    chase: 4,                                   // 最多幾隻同時追你，其他的先在旁邊等
+    s: [.4, .5, .6, .7],                        // 翻一格要幾秒：白、藍、紫、金
+    size: { belly: 2, lucky: 2, goldf: 2, wand: 2 }, // 佔兩格的東西，其他都是一格
+    kg: { bone: .2, lid: .1, can0: .2, yarn: .3, wand: .4, fish: .5, mack: 1.2, belly: 2.6, goldf: 4, milk: 1, nip: .2, bell: .6, lucky: 3, gear: 1, tooth: .4, gem: .3 }, heavy: 5, drag: .018, dragMax: .15, // 超過 heavy 公斤，每公斤慢 drag
+    fishy: ['bone', 'fish', 'mack', 'belly', 'goldf'], nose: [2.6, .5, 17], rain: .5, // 腥味傳多遠：底、乘上魚貨總價開根號、上限
+    slots: 4,                                   // 魚市場的背包多幾格
+    guns: 2,                                    // 除了罐頭手槍，還能帶幾把
+    sense: { cd: 20, T: 5, foe: 22, loot: 46 }, // 鬍鬚：冷卻、持續、感應多遠
+    open: [[150, 270], [230, 350], [300, 420]], haul: 370, rush: 370,                           // 兩個撤離點各在第幾秒打開（第一趟一開始就開著）
+    safe: [.05, .4, .42, .13], late: 490, boxes: { trash: [1, 2], chest: [2, 3], fridge: [2, 3], safe: [4, 4] },
+    tilt: 1, d: 21, port: 27, lead: .15 },       // 鏡頭：俯角（弧度）、電腦和直拿手機多遠、往瞄準方向偏幾成
 
   finds: ['smg', 'shotgun', 'bounce', 'laser', 'hush'],     // 木箱會開出、商店會賣的槍
   mix: { gun: 38, smg: 18, shield: 15, cheese: 12, skate: 17 },     // 各種老鼠的比例
@@ -96,6 +113,8 @@ window.CFG = {
     fish: { n: '小魚乾', v: 35, t: 1 }, wand: { n: '逗貓棒', v: 45, t: 1 }, milk: { n: '鮮奶', v: 40, t: 1 },
     nip: { n: '木天蓼', v: 90, t: 2 }, belly: { n: '鮪魚肚', v: 120, t: 2 },
     bell: { n: '金鈴鐺', v: 220, t: 3 }, lucky: { n: '招財貓', v: 380, t: 3 },
+    // 新的魚市場才有（m: 'dock'）
+    lid: { n: '罐頭蓋', v: 12, t: 0, m: 'dock' }, mack: { n: '鯖魚', v: 60, t: 1, m: 'dock' }, gear: { n: '小齒輪', v: 50, t: 1, m: 'dock' }, tooth: { n: '鼠幫金牙', v: 150, t: 2, m: 'dock' }, gem: { n: '貓眼石', v: 270, t: 3, m: 'dock' }, goldf: { n: '金魚王', v: 460, t: 3, m: 'dock' },
     // 只有起司工廠才有
     wheel: { n: '小起司輪', v: 65, t: 1, m: 'factory' }, truffle: { n: '松露起司', v: 165, t: 2, m: 'factory' }, spoon: { n: '金湯匙', v: 290, t: 3, m: 'factory' }, crown: { n: '起司王冠', v: 520, t: 3, m: 'factory' },
     // 只有飯店才有
@@ -109,7 +128,7 @@ window.CFG = {
 
   // ===== 地圖：need 撤離成功幾次才開放；days、jobs 只寫跟上面不一樣的字 =====
   maps: {
-    market:  { n: '老鼠魚市場', d: '好走，東西便宜一點。', need: 0, boss: 'boss' },
+    market:  { n: '老鼠魚市場', d: '很大一張，越裡面越危險，也越值錢。', need: 0, boss: 'boss', days: { rain: { d: '地上很滑，煞不住腳。雨聲大，老鼠比較聽不到槍聲，魚腥味也淡一半。' } } },
     factory: { n: '起司工廠', d: '東西更貴，老鼠更兇。', need: 1, boss: 'chef', mix: { gun: 27, smg: 18, shield: 13, cheese: 12, skate: 10, glue: 20 }, late: 185, rich: .17,
       days: { dark: { n: '工廠停電' }, fog: { n: '蒸氣外洩', d: '整間都是蒸氣，走近才看得到老鼠，牠們也一樣。' }, rain: { n: '牛奶打翻了', d: '地板很滑，煞不住腳。機器聲大，老鼠比較聽不到槍聲。' }, cheese: { n: '起司剛出爐', d: '起司鼠特別多，別站著不動。' }, skate: { n: '趕貨日', d: '送貨員都踩滑板，騙牠們去撞牆。' }, haul: { n: '今天出貨' }, twins: { n: '鼠老大來巡視', d: '起司大廚和鼠老大都在，也有兩個保險箱。' } },
       jobs: { boss: '打倒起司大廚或鼠老大' } },
@@ -127,7 +146,7 @@ window.CFG = {
     half:  { n: '換彈要準', d: '沒按中亮格，只裝半匣', x: .15 },
     ear:   { n: '順風耳', d: '老鼠聽得更遠，也看得更遠', x: .15 },
     nocan: { n: '罐頭打不開', d: '每踩兩次老鼠才回一條命', x: .3 },
-    rush:  { n: '沒時間了', d: '老鼠大隊 55 秒就到，一批接一批', x: .3 },
+    rush:  { n: '沒時間了', d: '老鼠大隊提早很多，一批接一批', x: .3 },
     bomb:  { n: '臨別禮物', d: '老鼠倒下會丟出一顆起司炸彈', x: .2 },
     helm:  { n: '安全帽', d: '每隻老鼠的帽子先擋三發，用踩的就沒差', x: .15 },
     thin:  { n: '餓著肚子', d: '一開始就只有一半的命', x: .35 } },
